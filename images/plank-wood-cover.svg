@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bgw" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E2218"/>
+      <stop offset="55%" stop-color="#122C21"/>
+      <stop offset="100%" stop-color="#061E14"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C49A6C"/>
+      <stop offset="100%" stop-color="#7A5434"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgw)"/>
+  <!-- Architectural Minimalist Kitchen / Dressing Line Art -->
+  <g transform="translate(215, 120)">
+    <rect x="0" y="0" width="370" height="230" rx="14" fill="rgba(247,244,213,0.06)" stroke="#C49A6C" stroke-width="2.5"/>
+    <rect x="20" y="20" width="102" height="190" rx="6" fill="url(#wood)" opacity="0.88"/>
+    <rect x="136" y="20" width="102" height="88" rx="6" fill="rgba(196,154,108,0.35)" stroke="#F7F4D5" stroke-width="1.5"/>
+    <rect x="136" y="122" width="102" height="88" rx="6" fill="rgba(131,153,88,0.28)" stroke="#F7F4D5" stroke-width="1.5"/>
+    <rect x="252" y="20" width="98" height="190" rx="6" fill="url(#wood)" opacity="0.72"/>
+    <line x1="106" y1="95" x2="106" y2="135" stroke="#F7F4D5" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="268" y1="95" x2="268" y2="135" stroke="#F7F4D5" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="438" text-anchor="middle" fill="#F7F4D5" font-family="Georgia, serif" font-size="42" font-weight="700" letter-spacing="3">PLANK WOOD</text>
+  <text x="400" y="476" text-anchor="middle" fill="#D3968C" font-family="sans-serif" font-size="16" font-weight="700" letter-spacing="3.5">CUSTOM KITCHENS • DRESSING • CONTENT PLAN</text>
+</svg>

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rana Nasser Abdelatti — Content Creation &amp; Copywriter</title>
+  <meta name="description" content="Interactive botanical twilight portfolio of Rana Nasser Abdelatti — Content Creation & Copywriter with 2+ years experience and 100+ clients across medical, commercial, and AI marketing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=10" />
+</head>
+<body>
+  <!-- Scroll Progress Botanical Luminescence Trail -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Interactive Enchanted Twilight Fireflies & Floating Lotus Petals Canvas -->
+  <canvas id="magicCanvas" aria-hidden="true"></canvas>
+
+  <!-- Magnetic Twilight Cursor Glow -->
+  <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+
+  <!-- Floating Dark Botanical Glass Navbar -->
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-gem"></span>
+        <span class="brand-name">Rana Nasser</span>
+        <span class="brand-sub">Content &amp; Copy</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link" data-section="about">About Me</a>
+        <a href="#medallion" class="nav-link" data-section="medallion">Medallion</a>
+        <a href="#sneak-peek" class="nav-link" data-section="sneak-peek">Sneak Peek</a>
+        <a href="#work" class="nav-link" data-section="work">Clients &amp; Work</a>
+        <a href="#contact" class="nav-link nav-cta" data-section="contact">Contact</a>
+      </nav>
+      <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about">About Me</a>
+      <a href="#medallion">Skills Medallion</a>
+      <a href="#sneak-peek">Sneak Peek</a>
+      <a href="#work">Clients &amp; Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       ACT 1: FULL-BLEED INTEGRATED INTERACTIVE HERO PAINTING
+       Click directly on Rana, the Laptop, the Medallion & the Mailbox!
+       ========================================================= -->
+  <section id="hero" class="hero-scene-section">
+    <!-- Full-bleed interactive painted canvas container -->
+    <div class="hero-canvas-stage" id="heroStage">
+      <img
+        src="images/hero-flora-2k.jpg?v=6"
+        alt="Rana Nasser Abdelatti in an enchanted twilight botanical garden — 2K medium shot interactive portfolio scene"
+        class="hero-scene-img"
+        id="heroSceneImg"
+      />
+      <div class="hero-ambient-overlay"></div>
+
+      <!-- Subtle Editorial Title Overlay (Top-Left Sky Area — Never Covers Rana!) -->
+      <div class="hero-title-block">
+        <div class="hero-kicker">
+          <span class="kicker-dot"></span>
+          <span>INTERACTIVE SCENE • CLICK PAINTED OBJECTS TO EXPLORE</span>
+        </div>
+        <h1 class="hero-heading">
+          <span class="hero-name">Rana Nasser Abdelatti</span>
+          <span class="hero-role">Content Creation &amp; Copywriter</span>
+        </h1>
+        <p class="hero-tagline">
+          2+ years crafting scroll-stopping copy, strategy &amp; AI scripts for <strong>100+ clients</strong> — blending clinical lab precision with an artist’s visual eye.
+        </p>
+      </div>
+
+      <!-- DIRECT ON-PAINTING INTERACTIVE HOTSPOTS (Coordinates tuned to the painted objects!) -->
+      <div class="painted-hotspots-layer" id="paintedHotspots">
+
+        <!-- 1. Painted RANA (Center, Large & Prominent) -> About Me -->
+        <button
+          type="button"
+          class="painted-hotspot hs-rana"
+          data-target="#about"
+          aria-label="Click Rana to explore About Me"
+        >
+          <span class="magic-beacon">
+            <span class="beacon-ring"></span>
+            <span class="beacon-core"></span>
+          </span>
+          <span class="hotspot-pill">
+            <span class="hp-eyebrow">Click Me ✦</span>
+            <span class="hp-title">About Me</span>
+          </span>
+        </button>
+
+        <!-- 2. Painted LAPTOP (Lower-Left) -> Clients & Content Work -->
+        <button
+          type="button"
+          class="painted-hotspot hs-laptop"
+          data-target="#work"
+          aria-label="Click the Laptop to explore Content Creation Work"
+        >
+          <span class="magic-beacon">
+            <span class="beacon-ring"></span>
+            <span class="beacon-core"></span>
+          </span>
+          <span class="hotspot-pill">
+            <span class="hp-eyebrow">Open Laptop ✦</span>
+            <span class="hp-title">Content Work &amp; Clients</span>
+          </span>
+        </button>
+
+        <!-- 3. Painted MEDALLION (Lower-Right) -> Interactive Skills Medallion & Sneak Peek -->
+        <button
+          type="button"
+          class="painted-hotspot hs-medallion"
+          data-target="#medallion"
+          aria-label="Click the Medallion to explore Skills and Sneak Peek"
+        >
+          <span class="magic-beacon">
+            <span class="beacon-ring"></span>
+            <span class="beacon-core"></span>
+          </span>
+          <span class="hotspot-pill">
+            <span class="hp-eyebrow">Tap Medallion ✦</span>
+            <span class="hp-title">Skills &amp; Sneak Peek</span>
+          </span>
+        </button>
+
+        <!-- 4. Painted MAILBOX & LETTER (Mid-Right) -> Contact & Links -->
+        <button
+          type="button"
+          class="painted-hotspot hs-mailbox"
+          data-target="#contact"
+          aria-label="Click the Mailbox to Contact Rana"
+        >
+          <span class="magic-beacon">
+            <span class="beacon-ring"></span>
+            <span class="beacon-core"></span>
+          </span>
+          <span class="hotspot-pill">
+            <span class="hp-eyebrow">Send a Letter ✦</span>
+            <span class="hp-title">Contact &amp; Links</span>
+          </span>
+        </button>
+
+      </div>
+
+      <!-- Bottom Interactive Scene Guide Bar (Also great for mobile users) -->
+      <div class="hero-bottom-dock">
+        <button type="button" class="dock-btn" data-target="#about">
+          <span class="dock-dot rosy"></span> About Me
+        </button>
+        <button type="button" class="dock-btn" data-target="#work">
+          <span class="dock-dot moss"></span> Laptop • Work
+        </button>
+        <button type="button" class="dock-btn" data-target="#medallion">
+          <span class="dock-dot beige"></span> Skills Medallion
+        </button>
+        <button type="button" class="dock-btn" data-target="#contact">
+          <span class="dock-dot teal"></span> Mailbox • Contact
+        </button>
+      </div>
+    </div>
+
+    <!-- Smooth Dark-Emerald Organic Transition -->
+    <div class="section-fade-bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- =========================================================
+       ACT 2: ABOUT ME (SCROLL-FLYING BOTANICAL EDITORIAL)
+       ========================================================= -->
+  <section id="about" class="section about-section">
+    <!-- Scroll-Linked Flying Botanical Silhouettes -->
+    <div class="fly-ornament fly-left-lotus" data-parallax-x="-65" data-parallax-rot="-14" aria-hidden="true">
+      <svg viewBox="0 0 180 180" fill="none">
+        <path d="M90 18 C110 56 124 94 90 144 C56 94 70 56 90 18 Z" fill="#D3968C" opacity="0.22"/>
+        <path d="M90 144 C46 118 22 86 28 48 C62 66 80 96 90 144 Z" fill="#839958" opacity="0.2"/>
+        <path d="M90 144 C134 118 158 86 152 48 C118 66 100 96 90 144 Z" fill="#839958" opacity="0.2"/>
+        <circle cx="90" cy="78" r="4" fill="#F7F4D5" opacity="0.7"/>
+      </svg>
+    </div>
+    <div class="fly-ornament fly-right-leaf" data-parallax-x="75" data-parallax-rot="18" aria-hidden="true">
+      <svg viewBox="0 0 180 180" fill="none">
+        <path d="M24 156 C40 84 90 34 158 22 C142 92 94 140 24 156 Z" fill="#105666" opacity="0.38" stroke="#839958" stroke-width="1.5"/>
+        <path d="M28 152 Q88 90 152 28" stroke="#F7F4D5" stroke-width="1.2" opacity="0.35"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="section-header" data-anim="fly-up">
+        <span class="section-pill">✦ CHAPTER 01 • ABOUT ME</span>
+        <h2 class="section-title">A Medical Lab Specialist With an Artist’s Eye &amp; a Copywriter’s Mind</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Portrait Column (Flies in from Left) -->
+        <div class="about-portrait-col" data-anim="fly-left">
+          <div class="flora-portrait-card">
+            <div class="portrait-glow-ring">
+              <img src="images/rana-portrait-2k.jpg?v=7" alt="Rana Nasser Abdelatti — Flora Botanical Portrait" />
+            </div>
+            <div class="portrait-badge">
+              <span>✦ 2+ Years • 100+ Clients</span>
+            </div>
+            <h3 class="portrait-name">Rana Nasser Abdelatti</h3>
+            <p class="portrait-role">Content Creation &amp; Copywriter</p>
+            <div class="portrait-actions">
+              <a href="#work" class="btn-primary-glow">Explore Work ↓</a>
+              <a href="#contact" class="btn-outline-glow">Contact Me</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Story Column (Flies in from Right) -->
+        <div class="about-story-col" data-anim="fly-right">
+          <div class="glass-story-card">
+            <p class="story-lead">
+              Hi, I’m <strong>Rana Nasser Abdelatti</strong> — originally a <strong>Medical Laboratory Specialist</strong>, and for the past <strong>2+ years</strong> I’ve been crafting high-converting <strong>Content Creation &amp; Copywriting</strong> across <strong>100+ clients</strong> spanning healthcare, commercial retail, F&amp;B, luxury niches, and AI marketing.
+            </p>
+            <p class="story-body">
+              That dual background is my unfair advantage. In <strong>Healthcare &amp; Medical Content</strong>, I write with genuine clinical accuracy and ethical discipline — zero exaggerated claims, yet deeply empathetic and human. In <strong>Commercial &amp; Creative Campaigns</strong>, I build sharp hooks, viral trendjacking concepts, and AI video scripts engineered to stop the scroll and convert.
+            </p>
+            <p class="story-body">
+              Because I also love <strong>traditional &amp; digital illustration, photography, and editing</strong>—and understand design fundamentals—I never stop at writing captions. I architect full <strong>Content Strategies</strong>, craft detailed <strong>Art Direction Briefs</strong>, and curate <strong>Pinterest Visual References</strong> so graphic designers bring every concept to life effortlessly.
+            </p>
+
+            <div class="about-pillars">
+              <button class="pillar-chip" data-filter-jump="medical" type="button">
+                <span class="pillar-ico">🩺</span>
+                <div>
+                  <strong>Medical &amp; Healthcare</strong>
+                  <span>Bariatric • Vascular • Dental • Radiology</span>
+                </div>
+              </button>
+              <button class="pillar-chip" data-filter-jump="commercial" type="button">
+                <span class="pillar-ico">🌿</span>
+                <div>
+                  <strong>Commercial &amp; Lifestyle</strong>
+                  <span>Office Safes • Arabic Coffee • Woodwork</span>
+                </div>
+              </button>
+              <button class="pillar-chip" data-filter-jump="strategy" type="button">
+                <span class="pillar-ico">✨</span>
+                <div>
+                  <strong>Strategy, AI &amp; Trends</strong>
+                  <span>Monthly Plans • Art Direction • AI Scripts</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Animated Live-Counting Stats Strip -->
+          <div class="stats-row" data-anim="fly-up">
+            <div class="stat-box">
+              <span class="stat-num" data-count="2" data-decimals="0" data-suffix="+">2+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-box featured-stat">
+              <span class="stat-num" data-count="100" data-decimals="0" data-suffix="+">100+</span>
+              <span class="stat-label">Clients Served</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num" data-count="63" data-decimals="0" data-suffix="+">63+</span>
+              <span class="stat-label">Curated Showcase Pieces</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num" data-count="11" data-decimals="0" data-suffix="">11</span>
+              <span class="stat-label">Medallion Charms</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ACT 3: SINGLE UNIFIED INTERACTIVE SKILLS MEDALLION
+       All 11 Charms Physically Hanging From ONE Central Golden Ring!
+       ========================================================= -->
+  <section id="medallion" class="section medallion-section">
+    <div class="fly-ornament fly-med-vine" data-parallax-x="60" data-parallax-rot="-10" aria-hidden="true">
+      <svg viewBox="0 0 220 220" fill="none">
+        <path d="M20 200 C80 150 110 80 195 25" stroke="#839958" stroke-width="2" opacity="0.35"/>
+        <circle cx="150" cy="65" r="14" fill="#D3968C" opacity="0.22"/>
+        <circle cx="92" cy="128" r="10" fill="#F7F4D5" opacity="0.22"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="section-header" data-anim="fly-up">
+        <span class="section-pill">✦ CHAPTER 02 • THE SKILLS MEDALLION</span>
+        <h2 class="section-title">A Sneak Peek at My Mind — All on One Keychain</h2>
+        <p class="section-desc">
+          Every skill I bring — from copywriting, strategy &amp; AI scripts to Pinterest references, illustration &amp; design tools — clustered together on one heart carabiner medallion. Click any charm to explore!
+        </p>
+      </div>
+
+      <!-- Charm Category Filter -->
+      <div class="charm-filters" data-anim="fly-up" role="tablist">
+        <button class="charm-filter-btn active" data-group="all" type="button">All Charms (11)</button>
+        <button class="charm-filter-btn" data-group="content" type="button">✦ Copy &amp; Strategy</button>
+        <button class="charm-filter-btn" data-group="tools" type="button">✦ AI &amp; Tools</button>
+        <button class="charm-filter-btn" data-group="visual" type="button">✦ Visual &amp; Art Sense</button>
+      </div>
+
+      <div class="medallion-workspace">
+        <!-- Fully Interactive Physics Heart Carabiner Keychain Stage -->
+        <div class="unified-medallion-stage heart-keychain-stage" id="medallionStage" data-anim="zoom-bloom">
+          <div class="keychain-physics-rig" id="keychainRig">
+            <!-- Dynamic SVG Heart Carabiner + Interlocking Split Rings + Chunky Gold Link Chains -->
+            <svg class="medallion-chains-svg" id="medallionChainsSvg" viewBox="0 0 600 540" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+            <!-- Interactive Varied-Shape Glossy Enamel Charms Clustered Under the Heart Ring -->
+            <div class="medallion-charms-layer" id="charmsRack" aria-label="Interactive Heart Keychain Charms"></div>
+          </div>
+          <div class="medallion-hint-chip">✦ Move across or tap anywhere on the keychain to swing it</div>
+        </div>
+
+        <!-- Dark-Teal Glass Charm Inspector -->
+        <div class="charm-inspector" id="charmInspector" data-anim="fly-right">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ACT 4: SNEAK PEEK HIGHLIGHTS (DYNAMIC FLY-IN GALLERY)
+       ========================================================= -->
+  <section id="sneak-peek" class="section sneak-section">
+    <div class="container">
+      <div class="section-header" data-anim="fly-up">
+        <span class="section-pill">✦ SNEAK PEEK • SIGNATURE HIGHLIGHTS</span>
+        <h2 class="section-title">Six Instant Previews — Tap Any Card to Launch Lightbox</h2>
+      </div>
+      <div class="sneak-grid" id="sneakGrid">
+        <!-- Populated dynamically with staggered fly-in -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ACT 5: CLIENT-BY-CLIENT INTERACTIVE PORTFOLIO
+       10 Featured Case Studies Selected from 100+ Clients
+       ========================================================= -->
+  <section id="work" class="section work-section">
+    <div class="fly-ornament fly-work-lotus" data-parallax-x="-70" data-parallax-rot="15" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none">
+        <circle cx="100" cy="100" r="78" stroke="#D3968C" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.28"/>
+        <path d="M100 32 C122 68 122 128 100 168 C78 128 78 68 100 32 Z" fill="#D3968C" opacity="0.14"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="section-header" data-anim="fly-up">
+        <span class="section-pill">✦ CHAPTER 03 • SELECTED FROM 100+ CLIENTS</span>
+        <h2 class="section-title">Featured Client Case Studies</h2>
+        <p class="section-desc">
+          Filter by industry or choose any featured brand below to explore live executed graphics, swipeable carousels, playable AI/Reels videos, and the authentic Arabic copywriting &amp; art direction briefs behind every piece.
+        </p>
+      </div>
+
+      <!-- Industry Category Filter Tabs -->
+      <div class="industry-tabs" id="industryTabs" data-anim="fly-up" role="tablist">
+        <button class="ind-tab active" data-cat="all" type="button">All Featured (10)</button>
+        <button class="ind-tab" data-cat="commercial" type="button">🌿 Commercial &amp; Lifestyle (3)</button>
+        <button class="ind-tab" data-cat="medical" type="button">🩺 Medical &amp; Radiology (5)</button>
+        <button class="ind-tab" data-cat="strategy" type="button">✨ Agency, AI &amp; Strategy (2)</button>
+      </div>
+
+      <!-- Interactive Client Selector Cards -->
+      <div class="client-shelf" id="clientShelf" data-anim="fly-up" role="tablist" aria-label="Select Client">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Active Client Showcase Stage -->
+      <div class="client-stage" id="clientStage" data-anim="fly-up">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ACT 6: ENCHANTED TWILIGHT CONTACT POSTCARD
+       ========================================================= -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="postcard-shell" data-anim="zoom-bloom">
+        <div class="postcard-visual" data-anim="fly-left">
+          <img src="images/rana-portrait-2k.jpg?v=7" alt="Rana Nasser — Contact Card" class="postcard-img" />
+          <div class="wax-stamp">
+            <span>RN</span>
+          </div>
+        </div>
+        <div class="postcard-content" data-anim="fly-right">
+          <span class="section-pill">✦ FINAL CHAPTER • LET’S CREATE</span>
+          <h2 class="postcard-title">Ready to Craft Your Brand’s Next Story?</h2>
+          <p class="postcard-desc">
+            Whether you need clinically accurate yet human medical content, scroll-stopping commercial &amp; AI video scripts, or a complete content strategy with clear designer references — drop me a message anytime.
+          </p>
+
+          <div class="contact-buttons contact-buttons-two">
+            <a href="https://wa.me/201016709410" target="_blank" rel="noopener noreferrer" class="contact-btn btn-whatsapp">
+              <span class="cbtn-ico">💬</span>
+              <span class="cbtn-text">
+                <strong>WhatsApp Direct</strong>
+                <small>01016709410</small>
+              </span>
+            </a>
+
+            <a href="mailto:rananasserabdelatti@gmail.com" class="contact-btn btn-email">
+              <span class="cbtn-ico">✉️</span>
+              <span class="cbtn-text">
+                <strong>Email Me</strong>
+                <small>rananasserabdelatti@gmail.com</small>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Rana Nasser Abdelatti — Content Creation &amp; Copywriter • 100+ Clients Worldwide 🌿</p>
+      <a href="#hero" class="back-top-btn">Back to the Garden ↑</a>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE WORK INSPECTOR MODAL (VIDEO + CAROUSEL + COPY)
+       ========================================================= -->
+  <div class="modal-backdrop" id="workModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close">✕</button>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js?v=10"></script>
+</body>
+</html>
