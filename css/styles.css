@@ -1040,7 +1040,7 @@ a {
 .unified-medallion-stage {
   position: relative;
   width: 100%;
-  aspect-ratio: 600 / 540;
+  aspect-ratio: 600 / 585;
   background:
     linear-gradient(to right, rgba(247, 244, 213, 0.045) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(247, 244, 213, 0.045) 1px, transparent 1px),
@@ -1055,7 +1055,10 @@ a {
 
 .keychain-physics-rig {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 46px;
   transform-origin: 45% 18%;
   will-change: transform;
   cursor: grab;
@@ -1488,9 +1491,10 @@ a {
 
 .client-shelf {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 12px;
   margin-bottom: 34px;
+  width: 100%;
 }
 
 .client-pill-card {
@@ -1498,6 +1502,9 @@ a {
   align-items: center;
   gap: 11px;
   padding: 11px 12px;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
   background: rgba(6, 30, 20, 0.76);
   border: 1.5px solid var(--border-subtle);
   border-radius: 18px;
@@ -1529,6 +1536,7 @@ a {
 }
 
 .client-pill-meta {
+  flex: 1;
   min-width: 0;
 }
 
@@ -2371,7 +2379,7 @@ a {
     grid-template-columns: repeat(3, 1fr);
   }
   .client-shelf {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .work-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -2411,27 +2419,73 @@ a {
     margin: 12px auto 0;
   }
   .unified-medallion-stage {
-    aspect-ratio: 1 / 1.05;
+    aspect-ratio: 600 / 615;
   }
-  .charm-pendant-btn {
-    width: 48px;
-    height: 48px;
+  .keychain-physics-rig {
+    bottom: 50px;
   }
-  .charm-pendant-btn svg {
+  .kc-pill {
+    font-size: 0.64rem;
+    padding: 6px 10px;
+    border-width: 2px;
+  }
+  .kc-pill.vertical {
+    padding: 9px 6px;
+  }
+  .kc-tile {
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    border-width: 2px;
+  }
+  .kc-tile svg {
+    width: 22px;
+    height: 22px;
+  }
+  .kc-tile-abbr {
+    font-size: 0.82rem;
+  }
+  .kc-badge {
+    width: 46px;
+    height: 46px;
+    border-width: 2px;
+  }
+  .kc-badge svg {
     width: 28px;
     height: 28px;
   }
-  .charm-mini-tag {
-    font-size: 0.56rem;
-    max-width: 72px;
+  .kc-cutout svg {
+    width: 38px;
+    height: 38px;
+  }
+  .kc-eyelet {
+    width: 8px;
+    height: 8px;
+    top: -5px;
+    border-width: 2px;
+  }
+  .medallion-hint-chip {
+    bottom: 9px;
+    font-size: 0.66rem;
+    padding: 4px 11px;
+    max-width: calc(100% - 18px);
+    white-space: normal;
+    text-align: center;
+    line-height: 1.3;
   }
   .about-pillars,
   .contact-buttons { grid-template-columns: 1fr; }
   .stats-row,
-  .sneak-grid,
-  .client-shelf { grid-template-columns: repeat(2, 1fr); }
+  .sneak-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .client-shelf {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .client-pill-card {
+    padding: 10px 12px;
+  }
   .work-grid { grid-template-columns: 1fr; }
   .client-stage,
   .postcard-shell,
-  .glass-story-card { padding: 22px; }
+  .glass-story-card { padding: 20px; }
 }

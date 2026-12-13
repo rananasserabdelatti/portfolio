@@ -301,14 +301,14 @@ const KEYCHAIN_CHARMS_CONFIG = {
   copywriting:    { kind: 'pill',   label: 'Copywriting',   bg: '#D3968C', x: 144, y: 248, ring: 'L', tilt: -18 },
   strategy:       { kind: 'pill',   label: 'Strategy',      bg: '#839958', x: 422, y: 214, ring: 'R', tilt: -2  },
   'video-scripts':{ kind: 'pill',   label: 'AI Scripts',    bg: '#3B9BB0', x: 434, y: 280, ring: 'R', tilt: 14  },
-  ideation:       { kind: 'pill',   label: 'Storytelling',  bg: '#E8BC66', x: 458, y: 364, ring: 'R', tilt: 16  },
-  'art-direction':{ kind: 'pillV',  label: 'Art Direction', bg: '#F7F4D5', x: 226, y: 386, ring: 'L', tilt: 7   },
-  'medical-edge': { kind: 'badge',  bg: '#D3968C',          x: 230, y: 312, ring: 'L', tilt: -6  },
-  'ai-tools':     { kind: 'cutout',                         x: 294, y: 384, ring: 'L', tilt: 6   },
-  organization:   { kind: 'tile',   abbr: 'Sheets', color: '#839958', x: 152, y: 326, ring: 'L', tilt: 12 },
-  drawing:        { kind: 'cutout',                         x: 162, y: 394, ring: 'L', tilt: -8  },
-  'canva-capcut': { kind: 'tile',   abbr: 'Canva',  color: '#4CC3D9', x: 344, y: 318, ring: 'R', tilt: -14 },
-  'design-basics':{ kind: 'tile',   abbr: 'Ai',     color: '#D3968C', x: 384, y: 368, ring: 'R', tilt: -8  }
+  ideation:       { kind: 'pill',   label: 'Storytelling',  bg: '#E8BC66', x: 472, y: 356, ring: 'R', tilt: 15  },
+  'art-direction':{ kind: 'pillV',  label: 'Art Direction', bg: '#F7F4D5', x: 226, y: 360, ring: 'L', tilt: 7   },
+  'medical-edge': { kind: 'badge',  bg: '#D3968C',          x: 230, y: 304, ring: 'L', tilt: -6  },
+  'ai-tools':     { kind: 'cutout',                         x: 294, y: 374, ring: 'L', tilt: 6   },
+  organization:   { kind: 'tile',   abbr: 'Sheets', color: '#839958', x: 152, y: 322, ring: 'L', tilt: 12 },
+  drawing:        { kind: 'cutout',                         x: 158, y: 382, ring: 'L', tilt: -8  },
+  'canva-capcut': { kind: 'tile',   abbr: 'Canva',  color: '#4CC3D9', x: 344, y: 314, ring: 'R', tilt: -14 },
+  'design-basics':{ kind: 'tile',   abbr: 'Ai',     color: '#D3968C', x: 380, y: 368, ring: 'R', tilt: -8  }
 };
 
 function renderCharms() {
