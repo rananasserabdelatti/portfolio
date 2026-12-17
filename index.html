@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=11" />
+  <link rel="stylesheet" href="css/styles.css?v=12" />
 </head>
 <body>
   <!-- Scroll Progress Botanical Luminescence Trail -->
@@ -34,6 +34,7 @@
         <a href="#about" class="nav-link" data-section="about">About Me</a>
         <a href="#medallion" class="nav-link" data-section="medallion">Medallion</a>
         <a href="#sneak-peek" class="nav-link" data-section="sneak-peek">Sneak Peek</a>
+        <a href="#high-reach" class="nav-link" data-section="high-reach">High Reach</a>
         <a href="#work" class="nav-link" data-section="work">Clients &amp; Work</a>
         <a href="#contact" class="nav-link nav-cta" data-section="contact">Contact</a>
       </nav>
@@ -45,6 +46,7 @@
       <a href="#about">About Me</a>
       <a href="#medallion">Skills Medallion</a>
       <a href="#sneak-peek">Sneak Peek</a>
+      <a href="#high-reach">🔥 High Reach</a>
       <a href="#work">Clients &amp; Work</a>
       <a href="#contact">Contact</a>
     </div>
@@ -247,7 +249,7 @@
                   <span>Office Safes • Arabic Coffee • Woodwork</span>
                 </div>
               </button>
-              <button class="pillar-chip" data-filter-jump="strategy" type="button">
+              <button class="pillar-chip" data-filter-jump="others" type="button">
                 <span class="pillar-ico">✨</span>
                 <div>
                   <strong>Strategy, AI &amp; Trends</strong>
@@ -268,7 +270,7 @@
               <span class="stat-label">Clients Served</span>
             </div>
             <div class="stat-box">
-              <span class="stat-num" data-count="63" data-decimals="0" data-suffix="+">63+</span>
+              <span class="stat-num" data-count="114" data-decimals="0" data-suffix="+">114+</span>
               <span class="stat-label">Curated Showcase Pieces</span>
             </div>
             <div class="stat-box">
@@ -347,8 +349,33 @@
   </section>
 
   <!-- =========================================================
+       ACT 4B: VIRAL & HIGH-REACH LIVE PROOF (15 LIVE FB LINKS)
+       ========================================================= -->
+  <section id="high-reach" class="section high-reach-section">
+    <div class="container">
+      <div class="section-header" data-anim="fly-up">
+        <span class="section-pill">🔥 LIVE PERFORMANCE • PROVEN ORGANIC REACH</span>
+        <h2 class="section-title">Viral &amp; High-Reach Live Highlights</h2>
+        <p class="section-desc">
+          Real published Facebook posts &amp; reels that drove strong organic reach, shares, and client engagement — tap any card to open the live post directly on Facebook.
+        </p>
+      </div>
+
+      <div class="hr-filters" id="hrFilters" data-anim="fly-up" role="tablist">
+        <button class="hr-filter-btn active" data-hr="all" type="button">🔥 All High-Reach (15)</button>
+        <button class="hr-filter-btn" data-hr="reel" type="button">🎬 High-Reach Reels (6)</button>
+        <button class="hr-filter-btn" data-hr="post" type="button">📝 High-Reach Posts (9)</button>
+      </div>
+
+      <div class="high-reach-grid" id="highReachGrid">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
        ACT 5: CLIENT-BY-CLIENT INTERACTIVE PORTFOLIO
-       10 Featured Case Studies Selected from 100+ Clients
+       18 Featured Case Studies Selected from 100+ Clients
        ========================================================= -->
   <section id="work" class="section work-section">
     <div class="fly-ornament fly-work-lotus" data-parallax-x="-70" data-parallax-rot="15" aria-hidden="true">
@@ -360,19 +387,19 @@
 
     <div class="container">
       <div class="section-header" data-anim="fly-up">
-        <span class="section-pill">✦ CHAPTER 03 • SELECTED FROM 100+ CLIENTS</span>
+        <span class="section-pill">✦ CHAPTER 04 • SELECTED FROM 100+ CLIENTS</span>
         <h2 class="section-title">Featured Client Case Studies</h2>
         <p class="section-desc">
-          Filter by industry or choose any featured brand below to explore live executed graphics, swipeable carousels, playable AI/Reels videos, and the authentic Arabic copywriting &amp; art direction briefs behind every piece.
+          Filter by industry or choose any featured brand below to explore executed graphics, swipeable carousels, playable HD videos, and the authentic Arabic copywriting &amp; art direction briefs behind every piece. Clients without executed designs or videos yet are grouped under <strong>Others</strong>.
         </p>
       </div>
 
       <!-- Industry Category Filter Tabs -->
       <div class="industry-tabs" id="industryTabs" data-anim="fly-up" role="tablist">
-        <button class="ind-tab active" data-cat="all" type="button">All Featured (10)</button>
-        <button class="ind-tab" data-cat="commercial" type="button">🌿 Commercial &amp; Lifestyle (3)</button>
-        <button class="ind-tab" data-cat="medical" type="button">🩺 Medical &amp; Radiology (5)</button>
-        <button class="ind-tab" data-cat="strategy" type="button">✨ Agency, AI &amp; Strategy (2)</button>
+        <button class="ind-tab active" data-cat="all" type="button">All Featured (18)</button>
+        <button class="ind-tab" data-cat="commercial" type="button">🌿 Commercial &amp; Lifestyle (7)</button>
+        <button class="ind-tab" data-cat="medical" type="button">🩺 Medical &amp; Aesthetics (9)</button>
+        <button class="ind-tab" data-cat="others" type="button">✨ Others (2)</button>
       </div>
 
       <!-- Interactive Client Selector Cards -->
@@ -451,6 +478,6 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script type="module" src="js/app.js?v=11"></script>
+  <script type="module" src="js/app.js?v=12"></script>
 </body>
 </html>

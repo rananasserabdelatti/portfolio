@@ -1,8 +1,9 @@
-import { PORTFOLIO_DATA } from './portfolio-data.js?v=10';
+import { PORTFOLIO_DATA } from './portfolio-data.js?v=12';
 
 const state = {
   charmGroup: 'all',
   activeCharmId: PORTFOLIO_DATA.charms[0].id,
+  hrFilter: 'all',
   industryFilter: 'all',
   activeClientId: PORTFOLIO_DATA.clients[0].id,
   formatFilter: 'all',
@@ -616,6 +617,74 @@ function renderSneakPeek() {
 }
 
 /* ============================================================
+   5B. VIRAL & HIGH-REACH LIVE FACEBOOK HIGHLIGHTS
+   ============================================================ */
+function renderHighReach() {
+  const grid = document.getElementById('highReachGrid');
+  if (!grid || !PORTFOLIO_DATA.highReach?.length) return;
+
+  const items = PORTFOLIO_DATA.highReach.filter((hr) =>
+    state.hrFilter === 'all' ? true : hr.kind === state.hrFilter
+  );
+
+  grid.innerHTML = items
+    .map((hr) => {
+      const isReel = hr.kind === 'reel';
+      const badgeLabel = isReel ? '🎬 High-Reach Reel' : '📝 High-Reach Post';
+      return `
+        <article class="hr-card">
+          <a
+            href="${hr.url}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hr-thumb-wrap"
+            aria-label="Open ${escapeHtml(hr.titleEn)} on Facebook"
+          >
+            <img src="${hr.thumb}" alt="${escapeHtml(hr.titleEn)}" loading="lazy" referrerpolicy="no-referrer" />
+            <span class="hr-kind-badge ${isReel ? 'is-reel' : ''}">${badgeLabel}</span>
+            <span class="hr-live-pill">🔥 Live Proof ↗</span>
+          </a>
+          <div class="hr-body">
+            <div class="hr-meta">
+              <span class="hr-client">${escapeHtml(hr.client)}</span>
+              <span class="hr-dot">•</span>
+              <span class="hr-industry">${escapeHtml(hr.industry)}</span>
+            </div>
+            <h3 class="hr-title">${escapeHtml(hr.titleEn)}</h3>
+            <p class="hr-hook-ar" dir="rtl">${escapeHtml(hr.hookAr)}</p>
+            <div class="hr-actions">
+              <a href="${hr.url}" target="_blank" rel="noopener noreferrer" class="hr-fb-btn">
+                View Live on Facebook ↗
+              </a>
+              ${
+                hr.clientId
+                  ? `<button type="button" class="hr-jump-btn" data-hr-client="${hr.clientId}">Client Work →</button>`
+                  : ''
+              }
+            </div>
+          </div>
+        </article>
+      `;
+    })
+    .join('');
+
+  grid.querySelectorAll('.hr-jump-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      spawnSparkles(e.clientX, e.clientY, 8);
+      const cid = btn.dataset.hrClient;
+      state.industryFilter = 'all';
+      state.activeClientId = cid;
+      state.formatFilter = 'all';
+      document.querySelectorAll('.ind-tab').forEach((b) => {
+        b.classList.toggle('active', b.dataset.cat === 'all');
+      });
+      renderClients();
+      document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+}
+
+/* ============================================================
    6. FEATURED CLIENTS SHELF & ACTIVE CLIENT STAGE
    ============================================================ */
 function getFilteredClients() {
@@ -640,7 +709,7 @@ function renderClients() {
           <img src="${c.logo || c.cover}" alt="${c.nameEn}" class="client-thumb" loading="lazy" referrerpolicy="no-referrer" />
           <div class="client-pill-meta">
             <span class="client-pill-name">${c.nameEn}</span>
-            <span class="client-pill-sub">${c.items.length} pieces • ${c.badgeEn}</span>
+            <span class="client-pill-sub">${c.items.length} pieces • ${c.badgeEn || c.industryEn}</span>
           </div>
         </button>
       `;
@@ -929,7 +998,14 @@ function renderModal() {
       <div class="modal-copy-box" id="modalCopyBox">${escapeHtml(activeText)}</div>
 
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-        <button type="button" class="copy-chip" id="modalCopyBtn">📋 Copy Text</button>
+        <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px;">
+          <button type="button" class="copy-chip" id="modalCopyBtn">📋 Copy Text</button>
+          ${
+            item.fbUrl
+              ? `<a href="${item.fbUrl}" target="_blank" rel="noopener noreferrer" class="modal-fb-btn">🔥 View Live High-Reach Post ↗</a>`
+              : ''
+          }
+        </div>
         <span class="modal-sheet-ref">📄 ${item.sheetRef || ''}</span>
       </div>
 
@@ -1023,8 +1099,19 @@ document.addEventListener('DOMContentLoaded', () => {
   renderCharms();
   initKeychainPhysics();
   renderSneakPeek();
+  renderHighReach();
   renderClients();
   initScrollChoreography();
+
+  // High-Reach filter tabs
+  document.querySelectorAll('.hr-filter-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.hr-filter-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.hrFilter = btn.dataset.hr;
+      renderHighReach();
+    });
+  });
 
   // Mobile menu
   const menuBtn = document.getElementById('mobileMenuBtn');
