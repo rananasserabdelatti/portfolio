@@ -2735,10 +2735,22 @@ a {
   .glass-story-card { padding: 20px; }
   .fairy-guide {
     right: 10px;
-    top: 52%;
-    bottom: auto;
-    width: 78px;
-    height: 88px;
+    bottom: 12px;
+    top: auto;
+    width: 54px;
+    height: 58px;
+    transform: scale(0.92);
+  }
+  .fairy-guide.is-perched {
+    transform: scale(1);
+  }
+  .fairy-badge {
+    font-size: 0.56rem;
+    padding: 3px 7px;
+  }
+  .fairy-guide.is-hero-orbit {
+    width: 72px;
+    height: 76px;
   }
 }
 
@@ -2747,11 +2759,11 @@ a {
    ============================================================ */
 .fairy-guide {
   position: fixed;
-  right: 22px;
-  top: 50%;
-  bottom: auto;
-  width: 118px;
-  height: 122px;
+  right: 20px;
+  bottom: 22px;
+  top: auto;
+  width: 84px;
+  height: 88px;
   z-index: 95;
   display: flex;
   flex-direction: column;
@@ -2759,57 +2771,47 @@ a {
   justify-content: center;
   pointer-events: none;
   opacity: 0;
-  transform: translateY(-50%) scale(0.92);
-  transition: opacity 0.35s ease, transform 0.35s ease;
+  transform: scale(0.92);
+  transition: opacity 0.45s ease, transform 0.45s var(--ease-spring);
 }
 
 .fairy-guide.is-perched {
   pointer-events: auto;
   opacity: 1;
-  transform: translateY(-50%) scale(1);
+  transform: scale(1);
 }
 
-/* Miniature Rana gently flying around the main Hero scene on open / return */
+/* Miniature Rana flies smoothly ONCE on open, then parks cleanly in the side corner */
 .fairy-guide.is-hero-orbit {
   pointer-events: auto;
   opacity: 1;
-  right: auto;
-  bottom: auto;
-  left: 50%;
-  top: 42%;
-  width: 136px;
-  height: 128px;
-  animation: fairyHeroOrbit 5.2s ease-in-out forwards;
+  right: 20px;
+  bottom: 22px;
+  width: 96px;
+  height: 102px;
+  animation: fairyModernEntrance 2.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 .fairy-guide.is-hero-orbit .fairy-badge {
   opacity: 0;
 }
 
-@keyframes fairyHeroOrbit {
+@keyframes fairyModernEntrance {
   0% {
     opacity: 0;
-    transform: translate(-180px, 60px) scale(0.75) rotate(-6deg);
+    transform: translate(-38vw, -36vh) scale(0.75);
   }
-  18% {
+  35% {
     opacity: 1;
-    transform: translate(-190px, -110px) scale(0.95) rotate(-4deg);
+    transform: translate(-18vw, -44vh) scale(1);
   }
-  40% {
+  70% {
     opacity: 1;
-    transform: translate(115px, -145px) scale(1) rotate(5deg);
-  }
-  65% {
-    opacity: 1;
-    transform: translate(165px, 25px) scale(0.96) rotate(3deg);
-  }
-  85% {
-    opacity: 0.95;
-    transform: translate(-65px, 75px) scale(0.9) rotate(-3deg);
+    transform: translate(-6vw, -18vh) scale(0.96);
   }
   100% {
-    opacity: 0;
-    transform: translate(20px, 95px) scale(0.75) rotate(0deg);
+    opacity: 1;
+    transform: translate(0, 0) scale(0.92);
   }
 }
 

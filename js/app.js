@@ -1,4 +1,4 @@
-import { PORTFOLIO_DATA } from './portfolio-data.js?v=25';
+import { PORTFOLIO_DATA } from './portfolio-data.js?v=26';
 
 const state = {
   charmGroup: 'all',
@@ -187,13 +187,15 @@ function initFairyGuide() {
   ];
 
   let currentSection = 'hero';
-  let orbitTimer = null;
+  let hasPlayedEntrance = false;
 
-  function activateHeroFloat() {
-    clearTimeout(orbitTimer);
+  function playOnceAndPark() {
+    if (hasPlayedEntrance) {
+      fairy.classList.add('is-perched');
+      return;
+    }
+    hasPlayedEntrance = true;
     fairy.classList.remove('is-perched', 'is-hero-orbit');
-
-    // Fly miniature Rana gently around the main Hero scene on open / return
     void fairy.offsetWidth;
     fairy.classList.add('is-hero-orbit');
 
@@ -202,29 +204,31 @@ function initFairyGuide() {
       if (r.width > 0) {
         spawnSparkles(r.left + r.width / 2, r.top + r.height / 2, 14);
       }
-    }, 900);
+    }, 650);
 
-    orbitTimer = setTimeout(() => {
+    setTimeout(() => {
       fairy.classList.remove('is-hero-orbit');
-    }, 5250);
+      fairy.classList.add('is-perched');
+    }, 2620);
   }
 
   function enterMainSection(secId) {
     if (secId === currentSection) return;
     currentSection = secId;
 
+    // Update badge cleanly while staying parked in the corner (never re-animates!)
+    if (hasPlayedEntrance) {
+      fairy.classList.add('is-perched');
+    }
     if (secId === 'hero') {
-      activateHeroFloat();
+      if (badge) badge.textContent = 'Explore ↓';
       return;
     }
 
-    clearTimeout(orbitTimer);
-    fairy.classList.remove('is-hero-orbit');
-    fairy.classList.add('is-perched');
     const idx = mainSections.findIndex((s) => s.id === secId);
     const nextSec = mainSections[(idx + 1) % mainSections.length];
     if (badge) {
-      badge.textContent = idx === mainSections.length - 1 ? 'Back to Top ↑' : `Next: ${nextSec.label}`;
+      badge.textContent = idx === mainSections.length - 1 ? 'Top ↑' : `${nextSec.label}`;
     }
   }
 
@@ -259,8 +263,9 @@ function initFairyGuide() {
 
   observedEls.forEach((el) => sectionObs.observe(el));
 
-  // Gentle float on Hero
-  activateHeroFloat();
+  // Play entrance glide ONCE on load, then stay neatly parked in the side corner
+  if (badge) badge.textContent = 'Explore ↓';
+  setTimeout(playOnceAndPark, 260);
 }
 
 /* ============================================================
