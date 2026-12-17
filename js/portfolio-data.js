@@ -273,12 +273,12 @@ export const PORTFOLIO_DATA = {
       "badge": "✨ Storytelling"
     },
     {
-      "clientId": "waqar",
-      "itemId": "waqar-manifesto",
-      "labelAr": "وقار — استراتيجية 5 محاور",
-      "labelEn": "Waqar — 5-Pillar Strategy",
-      "thumb": "images/waqar-perfume.svg",
-      "badge": "🧭 Strategy Case"
+      "clientId": "lourvin",
+      "itemId": "lourvin-hero-bottle",
+      "badge": "✨ Luxury Perfume",
+      "labelAr": "LOURVIN — إطلاق عطر فاخر",
+      "labelEn": "LOURVIN — Luxury Launch",
+      "thumb": "https://lh3.googleusercontent.com/d/1RMZ2ZYZrtBNbw02kSHeSfZjXsW6fWvTV=s0"
     }
   ],
   "clients": [
@@ -1360,8 +1360,25 @@ export const PORTFOLIO_DATA = {
       "accent": "#3B5998",
       "cover": "https://lh3.googleusercontent.com/d/1blR0ebRHOKc6DMJWD78k9Z6Svw7zGk4w=s0",
       "badgeAr": "جراحة وسمنة + قصص",
-      "badgeEn": "Surgery + Storytelling",
+      "badgeEn": "Surgery + HD Reel & 5 Viral Posts",
       "items": [
+        {
+          "id": "zayan-sleeve-reel",
+          "type": "video",
+          "tagAr": "🔥 ريلز ريتش عالي",
+          "tagEn": "🔥 High-Reach Reel • HD",
+          "titleAr": "ريلز: متشيلش هم التكميم في بلقاس — بتشتري حياتك وصحتك",
+          "titleEn": "Sleeve Gastrectomy Reel — Buying Back Your Health",
+          "hookAr": "فاكر إن التكميم تكلفة كبيرة ومشوار متعب؟ إنت مش بتدفع فلوس في عملية، إنت بتشتري حياتك!",
+          "hookEn": "High-reach bariatric reel turning cost objections into a life-reclaiming investment in Belqas & Mansoura.",
+          "cover": "https://lh3.googleusercontent.com/d/1pb8BE_2sYjdpesW843IyLM9dBY4qhZ4j=s0",
+          "video": "https://drive.google.com/file/d/1J7fSfd0-ys60XVmIlvqUaqJAPlnVKcm1/preview",
+          "driveId": "1J7fSfd0-ys60XVmIlvqUaqJAPlnVKcm1",
+          "fbUrl": "https://www.facebook.com/share/r/1MVhGtbMWz/",
+          "caption": "🛡️ فاكر إن التكميم تكلفة كبيرة ومشوار متعب؟\nإنت مش بتدفع فلوس في عملية، إنت «بتشتري حياتك» وصحتك من تاني!\nدلوقتي وفرنالك عملية تكميم المعدة بالمنظار بأحدث الدباسات الأمريكية ومتابعة مستمرة خطوة بخطوة مع د. أحمد زيان.\n📍 بلقاس - المنصورة | 📞 0107 074 9373",
+          "artDirection": "ريلز إنساني واقعي يبدأ بمشهد معاناة مريض في الشارع ثم يتحول لرسالة طمأنينة وأمل مع غلاف واضح «متشيلش هم التكميم في بلقاس» يجذب الجمهور المحلي مباشرة.",
+          "sheetRef": "Dr_Ahmed_Zayan — High-Reach Reel"
+        },
         {
           "id": "zayan-first-dinner",
           "type": "graphic",
@@ -1632,8 +1649,41 @@ export const PORTFOLIO_DATA = {
       "accent": "#1B3B6F",
       "cover": "https://lh3.googleusercontent.com/d/14syrW68NmONO6Zr61DovN4XKJZTN8v-n=s0",
       "badgeAr": "مركز أشعة + سلسلة سكريبتات 3D",
-      "badgeEn": "Radiology + 3D Script Series",
+      "badgeEn": "Radiology + Viral Gallbladder Video",
       "items": [
+        {
+          "id": "gs-gallbladder-vid",
+          "type": "video",
+          "tagAr": "🔥 فيديو المرارة • ريتش عالي",
+          "tagEn": "🔥 High-Reach Gallbladder Reel",
+          "titleAr": "أبو يوسف وعزومة أول يوم رمضان — قصة وجع المرارة المفاجئ",
+          "titleEn": "Abu Youssef & Sudden Gallbladder Pain — Ramadan Story Reel",
+          "hookAr": "أبو يوسف وعزومة أول يوم رمضان.. مين فينا مستعد يضيع فرحة لمة أول يوم بسبب وجع المرارة المفاجئ؟",
+          "hookEn": "Viral emotional storytelling video following Abu Youssef through Ramadan family dinner to highlight early abdominal ultrasound for gallstones.",
+          "cover": "https://lh3.googleusercontent.com/d/1FVj8lIR7pOO6SFW2lIiCxZ0KL0zQI83v=w1200",
+          "video": "https://drive.google.com/file/d/1FVj8lIR7pOO6SFW2lIiCxZ0KL0zQI83v/preview",
+          "driveId": "1FVj8lIR7pOO6SFW2lIiCxZ0KL0zQI83v",
+          "fbUrl": "https://www.facebook.com/share/r/1FdseQqkFS/",
+          "caption": "أبو يوسف وعزومة أول يوم رمضان.. قصة كلنا ممكن نعيشها! 🌙🥘\nمين فينا مستعد يضيع فرحة لمة أول يوم، واللحظة اللي بنستناها طول السنة، بسبب وجع «مفاجئ» في جنبه أو عسر هضم مبيخلصش؟\n\nالحكاية دايماً بتبدأ بأعراض بسيطة بنطنشها وتطلع في الآخر حصوات أو التهاب في المرارة!\nاطمّن على صحتك بدري بسونار دقيق على البطن والحوض في جلوبال سكان للأشعة، وعيش رمضانك بصحة وراحة بال.\n📍 بلقاس: ميدان أولاد عمر - برج الجوهري الجديد | 📞 010 33 853 337",
+          "artDirection": "فيديو درامي سينمائي واقعي بأجواء رمضان المصرية (فوانيس الشارع، لمة السفرة، لحظة الألم المفاجئ) يربط القصة العاطفية مباشرة بأهمية الفحص المبكر بالسونار في جلوبال سكان.",
+          "sheetRef": "Global_Scan — Ramadan High-Reach Story"
+        },
+        {
+          "id": "gs-reassurance-vid",
+          "type": "video",
+          "tagAr": "فيديو قصصي HD",
+          "tagEn": "Storytelling Reel • HD",
+          "titleAr": "اطمّان الأب — لحظة قراءة تقرير الأشعة في البيت",
+          "titleEn": "A Father’s Peace of Mind — Radiology Storytelling Film",
+          "hookAr": "لحظة الاطمئنان على صحة الأب أغلى من أي حاجة — فحص دقيق يريح قلوب العيلة كلها",
+          "hookEn": "Warm family storytelling video capturing the relief of accurate diagnostic imaging at Global Scan.",
+          "cover": "https://lh3.googleusercontent.com/d/1dSAf4FdzetVu1HLr2u7YY-5cdhlH2JWg=w1200",
+          "video": "https://drive.google.com/file/d/1dSAf4FdzetVu1HLr2u7YY-5cdhlH2JWg/preview",
+          "driveId": "1dSAf4FdzetVu1HLr2u7YY-5cdhlH2JWg",
+          "caption": "أجمل لحظة في أي بيت مصري هي لحظة ما تطمّن على صحة والدك وتقرأ التقرير والنتيجة بخير 🤍🩺\nفي جلوبال سكان للأشعة، بنجمع بين أحدث أجهزة السونار والأشعة التشخيصية وبين راحة المريض وخصوصيته من أول دقيقة.\n📍 بلقاس: ميدان أولاد عمر - برج الجوهري الجديد | 📞 010 33 853 337",
+          "artDirection": "مشهد عائلي دافئ في إضاءة طبيعية يركز على تعبيرات الأب وابنه أثناء قراءة التقرير الطبي لتعزيز الثقة الإنسانية في مركز جلوبال سكان.",
+          "sheetRef": "Global_Scan — Storytelling Series"
+        },
         {
           "id": "global-echo",
           "type": "graphic",
@@ -2358,6 +2408,17 @@ export const PORTFOLIO_DATA = {
   ],
   "highReach": [
     {
+      "id": "hr-14",
+      "kind": "reel",
+      "url": "https://www.facebook.com/share/r/1FdseQqkFS/",
+      "client": "Global Scan Radiology",
+      "industry": "Gallbladder • Ramadan Video",
+      "titleEn": "Abu Youssef & Sudden Gallbladder Pain — Ramadan Video",
+      "hookAr": "أبو يوسف وعزومة أول يوم رمضان.. مين فينا مستعد يضيع فرحة لمة أول يوم بسبب وجع المرارة المفاجئ وعسر الهضم؟ قصة كلنا ممكن نعيشها! 🌙🥘",
+      "thumb": "https://lh3.googleusercontent.com/d/1FVj8lIR7pOO6SFW2lIiCxZ0KL0zQI83v=w1200",
+      "clientId": "global-scan"
+    },
+    {
       "id": "hr-1",
       "kind": "post",
       "url": "https://www.facebook.com/share/p/1DAZUV86e1/",
@@ -2369,17 +2430,6 @@ export const PORTFOLIO_DATA = {
       "clientId": "dr-ahmed-zayan"
     },
     {
-      "id": "hr-2",
-      "kind": "post",
-      "url": "https://www.facebook.com/share/p/1JXwy9EQd8/",
-      "client": "Dr. Ahmed Zayan",
-      "industry": "Bariatric Surgery",
-      "titleEn": "Weight Regain Years After Sleeve — Empathy & Science",
-      "hookAr": "«عملت تكميم من سنين.. والوزن رجع تاني؟» ناس كتير بتلوم نفسها وبتفتكر إن العملية فشلت أو إن إرادتها ضعيفة، لكن الحقيقة الطبية مختلفة...",
-      "thumb": "https://lh3.googleusercontent.com/d/1blR0ebRHOKc6DMJWD78k9Z6Svw7zGk4w=s0",
-      "clientId": "dr-ahmed-zayan"
-    },
-    {
       "id": "hr-3",
       "kind": "post",
       "url": "https://www.facebook.com/share/p/1KQedBQeEb/",
@@ -2387,7 +2437,18 @@ export const PORTFOLIO_DATA = {
       "industry": "General Surgery",
       "titleEn": "When Must I Remove the Gallbladder?",
       "hookAr": "«إمتى لازم أشيل المرارة؟».. سؤال بيشغل بال أي مريض بيعاني من وجع الجنب اليمين! الاعتماد على المسكنات مش بيعالج المشكلة...",
-      "thumb": "https://lh3.googleusercontent.com/d/1blR0ebRHOKc6DMJWD78k9Z6Svw7zGk4w=s0",
+      "thumb": "https://lh3.googleusercontent.com/d/1GCtUxbJtUwi8tli-btdjMIJdxv6IHYuV=s0",
+      "clientId": "dr-ahmed-zayan"
+    },
+    {
+      "id": "hr-2",
+      "kind": "post",
+      "url": "https://www.facebook.com/share/p/1JXwy9EQd8/",
+      "client": "Dr. Ahmed Zayan",
+      "industry": "Bariatric Surgery",
+      "titleEn": "Weight Regain Years After Sleeve — Empathy & Science",
+      "hookAr": "«عملت تكميم من سنين.. والوزن رجع تاني؟» ناس كتير بتلوم نفسها وبتفتكر إن العملية فشلت أو إن إرادتها ضعيفة، لكن الحقيقة الطبية مختلفة...",
+      "thumb": "https://lh3.googleusercontent.com/d/15CSiUjEeZHJelC3LK2PYy3LEAmCXAgyX=s0",
       "clientId": "dr-ahmed-zayan"
     },
     {
@@ -2398,7 +2459,7 @@ export const PORTFOLIO_DATA = {
       "industry": "Bariatric Surgery",
       "titleEn": "You're Not Paying for Surgery — You're Buying Back Your Life",
       "hookAr": "🛡️ فاكر إن التكميم تكلفة كبيرة ومشوار متعب؟ إنت مش بتدفع فلوس في عملية، إنت «بتشتري حياتك» وصحتك من تاني!",
-      "thumb": "https://lh3.googleusercontent.com/d/1blR0ebRHOKc6DMJWD78k9Z6Svw7zGk4w=s0",
+      "thumb": "https://lh3.googleusercontent.com/d/1pb8BE_2sYjdpesW843IyLM9dBY4qhZ4j=s0",
       "clientId": "dr-ahmed-zayan"
     },
     {
@@ -2409,7 +2470,7 @@ export const PORTFOLIO_DATA = {
       "industry": "Body Contouring",
       "titleEn": "Right Diagnosis First — Achieving Your Dream Silhouette",
       "hookAr": "عشان توصلي للقوام اللي بتحلمي بيه، التشخيص الصح هو أول خطوة! 📏 بنات كتير بتوصل لوزن كويس بس بتحتار تختار الإجراء الأنسب...",
-      "thumb": "https://lh3.googleusercontent.com/d/1blR0ebRHOKc6DMJWD78k9Z6Svw7zGk4w=s0",
+      "thumb": "https://lh3.googleusercontent.com/d/1Gf2Je18D0yCrrJlgF0RyNrkCeB8wcDb6=s0",
       "clientId": "dr-ahmed-zayan"
     },
     {
@@ -2468,6 +2529,17 @@ export const PORTFOLIO_DATA = {
       "clientId": "dr-mohamed-hossam"
     },
     {
+      "id": "hr-15",
+      "kind": "reel",
+      "url": "https://www.facebook.com/share/r/1btwjRh8HX/",
+      "client": "Diamond Clinic",
+      "industry": "Dermatology & Laser",
+      "titleEn": "Deka Laser — Pain-Free Cooling Technology Hero Reel",
+      "hookAr": "في Diamond Clinic، بنقدملك الحل النهائي والأقوى عالمياً: 🇺🇸 جهاز الديكا (Deka Laser) — تبريد وهمي يخليكي تخلصي الجلسة براحة تامة...",
+      "thumb": "https://lh3.googleusercontent.com/d/1eVJlullCdPUgiwizFqkUe8vuD2vMHihp=w1200",
+      "clientId": "diamond-clinic"
+    },
+    {
       "id": "hr-11",
       "kind": "post",
       "url": "https://www.facebook.com/share/p/14w3G8bGNiR/",
@@ -2499,28 +2571,6 @@ export const PORTFOLIO_DATA = {
       "hookAr": "«خطة المذاكرة اللي عملتيها للإجازة طارت في الهواء مع العاصفة؟!» 🌪️📚🤦‍♀️ تقلبات الجو وعاصفة التراب كان ليهم رأي تاني...",
       "thumb": "https://lh3.googleusercontent.com/d/14tlyhQJcD4XYG2wv3m2mqJyuwblrY9rD=w1200",
       "clientId": "dr-amr-abdelhady"
-    },
-    {
-      "id": "hr-14",
-      "kind": "reel",
-      "url": "https://www.facebook.com/share/r/1FdseQqkFS/",
-      "client": "Global Scan Radiology",
-      "industry": "3D Medical Storytelling",
-      "titleEn": "Abu Youssef & First-Day Ramadan Dinner — 3D Story Reel",
-      "hookAr": "أبو يوسف وعزومة أول يوم رمضان.. قصة كلنا ممكن نعيشها! 🌙🥘 مين فينا مستعد يضيع فرحة لمة أول يوم بسبب وجع مفاجئ؟",
-      "thumb": "https://lh3.googleusercontent.com/d/14syrW68NmONO6Zr61DovN4XKJZTN8v-n=s0",
-      "clientId": "global-scan"
-    },
-    {
-      "id": "hr-15",
-      "kind": "reel",
-      "url": "https://www.facebook.com/share/r/1btwjRh8HX/",
-      "client": "Diamond Clinic",
-      "industry": "Dermatology & Laser",
-      "titleEn": "Deka Laser — Pain-Free Cooling Technology Hero Reel",
-      "hookAr": "في Diamond Clinic، بنقدملك الحل النهائي والأقوى عالمياً: 🇺🇸 جهاز الديكا (Deka Laser) — تبريد وهمي يخليكي تخلصي الجلسة براحة تامة...",
-      "thumb": "https://lh3.googleusercontent.com/d/1eVJlullCdPUgiwizFqkUe8vuD2vMHihp=w1200",
-      "clientId": "diamond-clinic"
     }
   ]
 };
