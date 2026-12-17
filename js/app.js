@@ -1,4 +1,4 @@
-import { PORTFOLIO_DATA } from './portfolio-data.js?v=15';
+import { PORTFOLIO_DATA } from './portfolio-data.js?v=25';
 
 const state = {
   charmGroup: 'all',
@@ -161,6 +161,106 @@ function initHeroInteractions() {
       }
     });
   });
+}
+
+/* ============================================================
+   2B. TINKER-BELL / WINX FAIRY GUIDE COMPANION
+   - Swirls on Hero arrival, disappears after landing, and re-swirls
+     whenever the visitor returns to #hero.
+   - Shrinks into a miniature perched guide inside each MAIN chapter
+     (#about, #medallion, #sneak-peek, #high-reach, #work, #contact),
+     twirling with pixie dust ONLY when changing MAIN chapters
+     (never on sub-tabs/filters!).
+   ============================================================ */
+function initFairyGuide() {
+  const fairy = document.getElementById('fairyGuide');
+  const badge = document.getElementById('fairyBadge');
+  if (!fairy) return;
+
+  const mainSections = [
+    { id: 'about',      label: 'About Me ↓' },
+    { id: 'medallion',  label: 'Sneak a Peek ↓' },
+    { id: 'sneak-peek', label: 'Highlights ↓' },
+    { id: 'high-reach', label: 'High Reach ↓' },
+    { id: 'work',       label: 'Clients & Work ↓' },
+    { id: 'contact',    label: 'Back to Top ↑' },
+  ];
+
+  let currentSection = 'hero';
+  let orbitTimer = null;
+
+  function activateHeroFloat() {
+    clearTimeout(orbitTimer);
+    fairy.classList.remove('is-perched', 'is-hero-orbit');
+
+    // Fly miniature Rana gently around the main Hero scene on open / return
+    void fairy.offsetWidth;
+    fairy.classList.add('is-hero-orbit');
+
+    setTimeout(() => {
+      const r = fairy.getBoundingClientRect();
+      if (r.width > 0) {
+        spawnSparkles(r.left + r.width / 2, r.top + r.height / 2, 14);
+      }
+    }, 900);
+
+    orbitTimer = setTimeout(() => {
+      fairy.classList.remove('is-hero-orbit');
+    }, 5250);
+  }
+
+  function enterMainSection(secId) {
+    if (secId === currentSection) return;
+    currentSection = secId;
+
+    if (secId === 'hero') {
+      activateHeroFloat();
+      return;
+    }
+
+    clearTimeout(orbitTimer);
+    fairy.classList.remove('is-hero-orbit');
+    fairy.classList.add('is-perched');
+    const idx = mainSections.findIndex((s) => s.id === secId);
+    const nextSec = mainSections[(idx + 1) % mainSections.length];
+    if (badge) {
+      badge.textContent = idx === mainSections.length - 1 ? 'Back to Top ↑' : `Next: ${nextSec.label}`;
+    }
+  }
+
+  // Click miniature Rana -> smoothly scroll to next MAIN section
+  fairy.addEventListener('click', (e) => {
+    e.stopPropagation();
+    spawnSparkles(e.clientX, e.clientY, 12);
+    const idx = mainSections.findIndex((s) => s.id === currentSection);
+    const targetId = idx === -1 ? 'about' : idx === mainSections.length - 1 ? 'hero' : mainSections[idx + 1].id;
+    document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // Track ONLY main sections
+  const observedEls = ['hero', ...mainSections.map((s) => s.id)]
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  const sectionObs = new IntersectionObserver(
+    (entries) => {
+      let best = null;
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          if (!best || en.intersectionRatio > best.intersectionRatio) best = en;
+        }
+      });
+      if (best && best.target?.id) {
+        enterMainSection(best.target.id);
+      }
+    },
+    { threshold: [0.22, 0.45] }
+  );
+
+  observedEls.forEach((el) => sectionObs.observe(el));
+
+  // Gentle float on Hero
+  activateHeroFloat();
 }
 
 /* ============================================================
@@ -1096,6 +1196,7 @@ function copyToClipboard(text) {
 document.addEventListener('DOMContentLoaded', () => {
   initMagicCanvas();
   initHeroInteractions();
+  initFairyGuide();
   renderCharms();
   initKeychainPhysics();
   renderSneakPeek();

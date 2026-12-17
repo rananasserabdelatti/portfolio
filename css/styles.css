@@ -329,7 +329,7 @@ a {
 .hero-canvas-stage {
   position: relative;
   width: 100%;
-  max-width: min(100vw, 178vh);
+  max-width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   box-shadow: 0 24px 100px rgba(3, 14, 9, 0.92);
@@ -451,33 +451,33 @@ a {
   outline: none;
 }
 
-/* Pixel-locked coordinates measured from hero-flora-hd.png (16:9 medium shot) */
+/* Pixel-locked coordinates for 2720x1530 (16:9) Widescreen Desk & Lab Coat Hero */
 .hs-rana {
-  left: 38%;
-  top: 10%;
-  width: 24%;
-  height: 86%;
+  left: 39%;
+  top: 20%;
+  width: 22%;
+  height: 74%;
 }
 
 .hs-laptop {
-  left: 3%;
-  top: 64%;
-  width: 24%;
-  height: 34%;
+  left: 20%;
+  top: 47%;
+  width: 19%;
+  height: 24%;
 }
 
 .hs-mailbox {
-  left: 79%;
-  top: 43%;
-  width: 17%;
-  height: 27%;
+  left: 83%;
+  top: 31%;
+  width: 15%;
+  height: 24%;
 }
 
 .hs-medallion {
-  left: 85%;
-  top: 69%;
-  width: 12%;
-  height: 27%;
+  left: 90%;
+  top: 57%;
+  width: 8%;
+  height: 20%;
 }
 
 /* Subtle Hover Glow Directly on the Painted Object */
@@ -563,9 +563,16 @@ a {
 
 /* Offset each tooltip cleanly OUTSIDE its painted prop so it NEVER covers the artwork */
 .hs-rana .hotspot-pill {
-  top: 6%;
-  left: 100%;
-  transform: translate(-8px, 6px) scale(0.95);
+  top: 60%;
+  left: 92%;
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+  animation: clickMeFloat 3.2s ease-in-out infinite;
+}
+
+@keyframes clickMeFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-5px); }
 }
 
 .hs-laptop .hotspot-pill {
@@ -2726,4 +2733,164 @@ a {
   .client-stage,
   .postcard-shell,
   .glass-story-card { padding: 20px; }
+  .fairy-guide {
+    right: 10px;
+    top: 52%;
+    bottom: auto;
+    width: 78px;
+    height: 88px;
+  }
+}
+
+/* ============================================================
+   MINIATURE RANA GUIDE (CLEAN KIMONO-HEM CUTOUT + FAST FLAPPING WINGS)
+   ============================================================ */
+.fairy-guide {
+  position: fixed;
+  right: 22px;
+  top: 50%;
+  bottom: auto;
+  width: 118px;
+  height: 122px;
+  z-index: 95;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-50%) scale(0.92);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.fairy-guide.is-perched {
+  pointer-events: auto;
+  opacity: 1;
+  transform: translateY(-50%) scale(1);
+}
+
+/* Miniature Rana gently flying around the main Hero scene on open / return */
+.fairy-guide.is-hero-orbit {
+  pointer-events: auto;
+  opacity: 1;
+  right: auto;
+  bottom: auto;
+  left: 50%;
+  top: 42%;
+  width: 136px;
+  height: 128px;
+  animation: fairyHeroOrbit 5.2s ease-in-out forwards;
+}
+
+.fairy-guide.is-hero-orbit .fairy-badge {
+  opacity: 0;
+}
+
+@keyframes fairyHeroOrbit {
+  0% {
+    opacity: 0;
+    transform: translate(-180px, 60px) scale(0.75) rotate(-6deg);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-190px, -110px) scale(0.95) rotate(-4deg);
+  }
+  40% {
+    opacity: 1;
+    transform: translate(115px, -145px) scale(1) rotate(5deg);
+  }
+  65% {
+    opacity: 1;
+    transform: translate(165px, 25px) scale(0.96) rotate(3deg);
+  }
+  85% {
+    opacity: 0.95;
+    transform: translate(-65px, 75px) scale(0.9) rotate(-3deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(20px, 95px) scale(0.75) rotate(0deg);
+  }
+}
+
+.fairy-aura {
+  position: absolute;
+  inset: -6px -10px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(247, 244, 213, 0.34) 0%, rgba(211, 150, 140, 0.18) 48%, transparent 72%);
+  filter: blur(5px);
+  pointer-events: none;
+}
+
+.fairy-sprite-box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: block;
+  animation: fairyGentleFlutter 3.2s ease-in-out infinite;
+}
+
+.fairy-wings-svg {
+  position: absolute;
+  inset: -4% -16% 10%;
+  width: 132%;
+  height: 92%;
+  z-index: 1;
+  pointer-events: none;
+  filter: drop-shadow(0 0 10px rgba(247, 244, 213, 0.6));
+}
+
+.fairy-wing-left {
+  transform-origin: 84px 66px;
+  animation: wingFlapLeft 0.22s ease-in-out infinite alternate;
+}
+
+.fairy-wing-right {
+  transform-origin: 96px 66px;
+  animation: wingFlapRight 0.22s ease-in-out infinite alternate;
+}
+
+@keyframes wingFlapLeft {
+  0%   { transform: rotate(-16deg) scaleX(1.04); }
+  100% { transform: rotate(12deg) scaleX(0.58); }
+}
+
+@keyframes wingFlapRight {
+  0%   { transform: rotate(16deg) scaleX(1.04); }
+  100% { transform: rotate(-12deg) scaleX(0.58); }
+}
+
+.fairy-cutout-img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 20px rgba(2, 10, 7, 0.78)) drop-shadow(0 0 10px rgba(247, 244, 213, 0.35));
+  transition: transform 0.25s ease;
+}
+
+@keyframes fairyGentleFlutter {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-7px); }
+}
+
+.fairy-guide:hover .fairy-sprite-box {
+  transform: scale(1.06);
+}
+
+.fairy-badge {
+  position: absolute;
+  top: calc(100% + 2px);
+  right: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(6, 30, 20, 0.92);
+  border: 1px solid rgba(211, 150, 140, 0.62);
+  color: var(--beige);
+  font-size: 0.66rem;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.48);
+  opacity: 1;
 }
