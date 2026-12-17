@@ -1,4 +1,4 @@
-// Verified Portfolio Dataset — Rana Nasser Abdelatti (17 Clients • 15 Live High-Reach Links • Direct Google Drive HD)
+// Verified Portfolio Dataset — Rana Nasser Abdelatti (16 Clients • 15 Live High-Reach Links • Direct Google Drive HD)
 export const PORTFOLIO_DATA = {
   "profile": {
     "nameAr": "رنا ناصر عبد العاطي",
@@ -273,12 +273,12 @@ export const PORTFOLIO_DATA = {
       "badge": "✨ Storytelling"
     },
     {
-      "clientId": "al-thunayan",
-      "itemId": "thu-winter-sidr",
-      "badge": "🍯 GCC Campaign",
-      "labelAr": "مناحل الثنيان — حملة الشتاء (الكويت)",
-      "labelEn": "Al-Thunayan — Kuwait Winter",
-      "thumb": "https://lh3.googleusercontent.com/d/165bFdvnnxdXZFh3_ixz85rsvgqq-8vU-=s0"
+      "clientId": "plank-wood",
+      "itemId": "pw-kitchens-carousel",
+      "badge": "🪵 Woodwork",
+      "labelAr": "بلانك وود — مطابخ مودرن",
+      "labelEn": "Plank Wood — Modern Kitchens",
+      "thumb": "https://lh3.googleusercontent.com/d/1-qMnRAfCvG8OPQLbIko_PfxqmOSrBBMj=s0"
     }
   ],
   "clients": [
@@ -882,82 +882,6 @@ export const PORTFOLIO_DATA = {
         }
       ],
       "badgeEn": "Agribusiness + Mascot"
-    },
-    {
-      "id": "al-thunayan",
-      "category": "commercial",
-      "nameAr": "مناحل الثنيان — الكويت",
-      "nameEn": "Al-Thunayan Honey — Kuwait (GCC)",
-      "industryAr": "عسل طبيعي فاخر • السوق الخليجي (الكويت)",
-      "industryEn": "Premium Natural Honey • Kuwait GCC Market",
-      "roleAr": "حملة رأس السنة والشتاء • كوبي خليجي • توجيه بصري وفيديو",
-      "roleEn": "GCC Seasonal Campaign • Winter & New Year Copy • Video",
-      "summaryAr": "حملة موسمية فاخرة للسوق الكويتي (مناحل الثنيان المعتمدة بشهادتي ISO 9001 وISO 22000) تشمل عسل السدر والعسل الأبيض وعسل المانوكا مع فيديو رأس السنة.",
-      "summaryEn": "Luxury Gulf-market (Kuwait) New Year & Winter campaign for ISO-certified Al-Thunayan Honey—featuring Sidr, Royal White, and Manuka UMF blends with Apple Pay, Tabby & Tamara conversion hooks.",
-      "cover": "https://lh3.googleusercontent.com/d/165bFdvnnxdXZFh3_ixz85rsvgqq-8vU-=s0",
-      "logo": "https://lh3.googleusercontent.com/d/165bFdvnnxdXZFh3_ixz85rsvgqq-8vU-=s0",
-      "accent": "#E8BC66",
-      "items": [
-        {
-          "id": "thu-newyear-vid",
-          "type": "video",
-          "tagAr": "فيديو حملة HD",
-          "tagEn": "GCC Campaign Reel • HD",
-          "titleAr": "فيديو حملة رأس السنة — مناحل الثنيان الكويت",
-          "titleEn": "Al-Thunayan New Year Campaign Film (Kuwait)",
-          "hookAr": "ابدأ سنتك الجديدة بصحة ودفا من خيرات مناحل الثنيان الطبيعية 100%",
-          "hookEn": "Festive GCC seasonal video pairing golden honey visuals with 25% New Year offer urgency.",
-          "cover": "https://lh3.googleusercontent.com/d/1clWb2B9Ou6dZdnVoLkslgRWj6s2QenTG=w1200",
-          "video": "https://drive.google.com/file/d/1clWb2B9Ou6dZdnVoLkslgRWj6s2QenTG/preview",
-          "driveId": "1clWb2B9Ou6dZdnVoLkslgRWj6s2QenTG",
-          "caption": "ابدأ سنتك الجديدة بدفا وصحة مع عسل مناحل الثنيان الطبيعي 100% 🍯✨\n\nخصم 25% بمناسبة رأس السنة على أفخر أنواع السدر الكويتي والعماني، العسل الأبيض الملكي، وعسل المانوكا النيوزيلندي.\n✅ معتمد بشهادات ISO 9001 & ISO 22000\n💳 متوفر الدفع عبر Apple Pay • Tabby • Tamara\n📲 اطلب الآن واتساب: 1855888",
-          "artDirection": "فيديو ترويجي فاخر بإضاءة ذهبية دافئة يبرز قوام العسل الطبيعي وشهادات الجودة العالمية مع إبراز واضح لخصم 25% وخيارات الدفع المريحة بالسوق الكويتي.",
-          "sheetRef": "Al-Thunayan — New Year GCC Campaign"
-        },
-        {
-          "id": "thu-winter-sidr",
-          "type": "graphic",
-          "tagAr": "حملة الشتاء",
-          "tagEn": "Winter Offer • 25% OFF",
-          "titleAr": "دفا الشتا في كل ملعقة عسل — السدر الكويتي والعماني",
-          "titleEn": "Winter Warmth in Every Spoon — Kuwaiti & Omani Sidr",
-          "hookAr": "دفا الشتا في كل ملعقة عسل طبيعي 100% — خصم 25%",
-          "hookEn": "Moody dark-gold winter visual highlighting Kuwaiti Sidr, Omani Sidr, and Special Sidr jars with golden honey swirl.",
-          "image": "https://lh3.googleusercontent.com/d/165bFdvnnxdXZFh3_ixz85rsvgqq-8vU-=s0",
-          "caption": "2027 — دفا الشتا في كل ملعقة عسل 🍯❄️\n\nمناعتك ومناعة أسرتك في البرد تبدأ بملعقة من عسل السدر الطبيعي 100% من مناحل الثنيان (السدر الكويتي • السدر العماني • السدر المميز).\n🎁 استمتع بخصم 25% لفترة محدودة — اطلب الآن عبر واتساب 1855888.",
-          "artDirection": "تصميم شتوي داكن فاخر مع سكب ذهبي حيّ للعسل ولمسة ثلج وأغصان صنوبر مع إبراز شهادات ISO 9001 وISO 22000 وطرق الدفع (Tabby / Tamara / Apple Pay).",
-          "sheetRef": "Al-Thunayan — Winter Campaign"
-        },
-        {
-          "id": "thu-newyear-gift",
-          "type": "graphic",
-          "tagAr": "هدايا رأس السنة",
-          "tagEn": "Gifting Angle • 25% OFF",
-          "titleAr": "أحلى هدية برأس السنة — عسل أبيض ملكي وطلح بري",
-          "titleEn": "The Finest New Year Gift — Royal White & Acacia Honey",
-          "hookAr": "أحلى هدية تجمع بين الفخامة والفائدة — عسل أبيض وطلح طبيعي 100%",
-          "hookEn": "Cream-and-gold gifting layout positioning Royal White, Kyrgyzstan White, and Desert Acacia honey as premium seasonal gifts.",
-          "image": "https://lh3.googleusercontent.com/d/1O71Pg3oO_lZXPfLndojMSXmYz6Mb2K3R=s0",
-          "caption": "أحلى هدية برأس السنة.. هدية فاخرة تعبّر عن اهتمامك بصحة من تحب 🤍🍯\n\nمجموعة العسل الأبيض الملكي، العسل الأبيض القرغيزستاني، وعسل الطلح البري الطبيعي 100% — الآن بخصم 25%.\n📲 للطلب الفوري: 1855888",
-          "artDirection": "خلفية كريمي دافئة بشريط ساتان ذهبي وسكب مزدوج من العسل الأبيض والذهبي يضفي طابع هدايا راقية تناسب الذوق الخليجي.",
-          "sheetRef": "Al-Thunayan — New Year Campaign"
-        },
-        {
-          "id": "thu-manuka-energy",
-          "type": "graphic",
-          "tagAr": "طاقة ومانوكا",
-          "tagEn": "Manuka & Blends • 25% OFF",
-          "titleAr": "ابدأ سنتك بطاقة — عسل المانوكا وخلطات الثنيان الخاصة",
-          "titleEn": "Start Your Year With Energy — Manuka UMF & Special Blends",
-          "hookAr": "عسل المانوكا النيوزيلندي UMF 16+ و18+ مع عسل السمر الملكي",
-          "hookEn": "High-energy golden honeycomb visual showcasing certified Manuka Doctor UMF 16+/18+ and Royal Acacia blends.",
-          "image": "https://lh3.googleusercontent.com/d/1ravGRm5bVwa0hUH1sXbaLoMCnsHbvWw6=s0",
-          "caption": "ابدأ سنتك بطاقة طبيعية ونشاط متجدد ⚡🍯\n\nخلطات الثنيان الخاصة وعسل المانوكا النيوزيلندي الأصلي (UMF 16+ / UMF 18+) مع عسل السمر الملكي بغذاء الملكات.\n🔥 خصم 25% وتوصيل سريع — اطلب الآن: 1855888",
-          "artDirection": "تكوين ذهبي مشرق بخلية نحل وتوت وعين جمل وقرفة يبرز المكونات الطبيعية الداعمة للطاقة مع شارة +18 وخصم 25% بوضوح.",
-          "sheetRef": "Al-Thunayan — New Year Campaign"
-        }
-      ],
-      "badgeEn": "Kuwait GCC + Honey Video"
     },
     {
       "id": "dr-mohamed-hossam",
