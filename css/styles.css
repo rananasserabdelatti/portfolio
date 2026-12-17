@@ -2735,7 +2735,7 @@ a {
   .glass-story-card { padding: 20px; }
   .fairy-guide {
     right: 10px;
-    bottom: 12px;
+    bottom: 34px;
     top: auto;
     width: 54px;
     height: 58px;
@@ -2760,7 +2760,7 @@ a {
 .fairy-guide {
   position: fixed;
   right: 20px;
-  bottom: 22px;
+  bottom: 38px;
   top: auto;
   width: 84px;
   height: 88px;
@@ -2786,7 +2786,7 @@ a {
   pointer-events: auto;
   opacity: 1;
   right: 20px;
-  bottom: 22px;
+  bottom: 38px;
   width: 96px;
   height: 102px;
   animation: fairyModernEntrance 2.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;

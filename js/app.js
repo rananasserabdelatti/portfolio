@@ -1,4 +1,4 @@
-import { PORTFOLIO_DATA } from './portfolio-data.js?v=26';
+import { PORTFOLIO_DATA } from './portfolio-data.js?v=27';
 
 const state = {
   charmGroup: 'all',
