@@ -1,4 +1,4 @@
-// Verified Portfolio Dataset — Rana Nasser Abdelatti (18 Clients • 15 Live High-Reach Links • Direct Google Drive HD)
+// Verified Portfolio Dataset — Rana Nasser Abdelatti (17 Clients • 15 Live High-Reach Links • Direct Google Drive HD)
 export const PORTFOLIO_DATA = {
   "profile": {
     "nameAr": "رنا ناصر عبد العاطي",
@@ -273,12 +273,12 @@ export const PORTFOLIO_DATA = {
       "badge": "✨ Storytelling"
     },
     {
-      "clientId": "lourvin",
-      "itemId": "lourvin-hero-bottle",
-      "badge": "✨ Luxury Perfume",
-      "labelAr": "LOURVIN — إطلاق عطر فاخر",
-      "labelEn": "LOURVIN — Luxury Launch",
-      "thumb": "https://lh3.googleusercontent.com/d/1RMZ2ZYZrtBNbw02kSHeSfZjXsW6fWvTV=s0"
+      "clientId": "al-thunayan",
+      "itemId": "thu-winter-sidr",
+      "badge": "🍯 GCC Campaign",
+      "labelAr": "مناحل الثنيان — حملة الشتاء (الكويت)",
+      "labelEn": "Al-Thunayan — Kuwait Winter",
+      "thumb": "https://lh3.googleusercontent.com/d/165bFdvnnxdXZFh3_ixz85rsvgqq-8vU-=s0"
     }
   ],
   "clients": [
@@ -882,102 +882,6 @@ export const PORTFOLIO_DATA = {
         }
       ],
       "badgeEn": "Agribusiness + Mascot"
-    },
-    {
-      "id": "lourvin",
-      "category": "commercial",
-      "nameAr": "لورفين للعطور الفاخرة — LOURVIN",
-      "nameEn": "LOURVIN — Luxury Eau de Parfum",
-      "industryAr": "عطور نيش فاخرة • إطلاق وهوية بصرية",
-      "industryEn": "Luxury Niche Perfumery • Brand Launch & Videos",
-      "roleAr": "إطلاق براند فاخر • توجيه بصري وفيديوهات • هوية حسّية",
-      "roleEn": "Luxury Launch Copy • Sensory Video Direction • Brand Identity",
-      "summaryAr": "حملة إطلاق وهوية بصرية كاملة لعلامة LOURVIN للعطور الفاخرة (Eau de Parfum Extrait) — تشمل فيديوهات سينمائية وتصوير زجاجة البرغندي والتغليف الفاخر.",
-      "summaryEn": "High-luxury brand launch showcase for LOURVIN Eau de Parfum Extrait—blending moody burgundy-and-obsidian aesthetics with cinematic promotional videos and bespoke unboxing mockups.",
-      "cover": "https://lh3.googleusercontent.com/d/1RMZ2ZYZrtBNbw02kSHeSfZjXsW6fWvTV=s0",
-      "logo": "https://lh3.googleusercontent.com/d/1xg9Y6Z49JnYElUxIJ5ivmdkXx90gh7ye=s0",
-      "accent": "#D3968C",
-      "items": [
-        {
-          "id": "lourvin-vid1",
-          "type": "video",
-          "tagAr": "فيديو إطلاق HD",
-          "tagEn": "Launch Film • HD",
-          "titleAr": "فيديو الإطلاق الرسمي الأول — LOURVIN Extrait",
-          "titleEn": "LOURVIN Official Launch Promo Film I",
-          "hookAr": "العطر الفاخر لا يُعلن عن نفسه بالضجيج.. بل بالأثر الذي يبقى بعدك",
-          "hookEn": "Atmospheric luxury launch reel highlighting deep burgundy glass, wooden cap texture, and signature presence.",
-          "cover": "https://lh3.googleusercontent.com/d/1w0e1klg1UqER1I8RR_MtRddz7Li8csGb=w1200",
-          "video": "https://drive.google.com/file/d/1w0e1klg1UqER1I8RR_MtRddz7Li8csGb/preview",
-          "driveId": "1w0e1klg1UqER1I8RR_MtRddz7Li8csGb",
-          "caption": "LOURVIN — Eau de Parfum Extrait (100ml)\n\nبعض العطور تُشمّ لثوانٍ.. وبعضها يتحوّل إلى توقيعك الشخصي في كل مكان تدخله.\nتوليفة نيش فاخرة بتركيز Extrait تمنحك ثباتاً استثنائياً وحضوراً هادئاً لا يُنسى.\n\n✨ اطلب زجاجتك الآن واستمتع بتجربة تغليف فاخرة تليق بذوقك.",
-          "artDirection": "إخراج بصري فاخر بطابع Dark Luxury (برغندي مخملي × أسود مطفي × إضاءة درامية ناعمة) مع حركة بطيئة تبرز تفاصيل الشعار الملكي LV وغطاء الخشب الطبيعي.",
-          "sheetRef": "LOURVIN — Launch Campaign"
-        },
-        {
-          "id": "lourvin-vid2",
-          "type": "video",
-          "tagAr": "فيديو ترويجي HD",
-          "tagEn": "Sensory Reel • HD",
-          "titleAr": "فيديو الإطلاق الثاني — تجربة الفخامة في كل تفصيلة",
-          "titleEn": "LOURVIN Sensory Campaign Film II",
-          "hookAr": "من أول لمسة للعلبة السوداء لحد آخر نوتة عطرية على ملابسك",
-          "hookEn": "Second cinematic video cut spotlighting LOURVIN's unboxing ritual and lasting Extrait projection.",
-          "cover": "https://lh3.googleusercontent.com/d/1UV6tCHtZyZAkzo45LTV8C0LLnYsB8byO=w1200",
-          "video": "https://drive.google.com/file/d/1UV6tCHtZyZAkzo45LTV8C0LLnYsB8byO/preview",
-          "driveId": "1UV6tCHtZyZAkzo45LTV8C0LLnYsB8byO",
-          "caption": "الفخامة الحقيقية تبدأ من التفاصيل..\nعلبة سوداء مطفية بختم مذهّب، زجاجة برغندي ثقيلة، ورائحة Extrait تحكي عنك قبل ما تتكلم.\n\nLOURVIN — Presence That Lingers.",
-          "artDirection": "لقطات ماكرو سينمائية للزجاجة والعلبة بانتقالات سلسة وإيقاع هادئ يرسّخ إحساس العطور الأوروبية الفاخرة.",
-          "sheetRef": "LOURVIN — Launch Campaign"
-        },
-        {
-          "id": "lourvin-hero-bottle",
-          "type": "graphic",
-          "tagAr": "صورة البطل",
-          "tagEn": "Hero Product Visual",
-          "titleAr": "الزجاجة والعلبة الرسمية — LOURVIN 100ml",
-          "titleEn": "Signature Burgundy Bottle & Matte Black Box",
-          "hookAr": "تصميم يجمع بين كلاسيكية الشعار الملكي وجرأة الزجاج البرغندي",
-          "hookEn": "Flagship marble-pedestal product visual with ivory petals setting LOURVIN's high-fashion tone.",
-          "image": "https://lh3.googleusercontent.com/d/1RMZ2ZYZrtBNbw02kSHeSfZjXsW6fWvTV=s0",
-          "caption": "LOURVIN Eau de Parfum — 100ML / 3.4 FL.OZ.\n\nصُمّم ليكون قطعة فنية على تسريحتك، وتوقيعاً عطرياً يرافقك في أهم مناسباتك.\nثبات عالٍ • تغليف فاخر مناسب للإهداء • تركيبة متوازنة.",
-          "artDirection": "تكوين Hero Shot على قاعدة رخامية دافئة مع بتلات كريمية وخلفية برغندي متدرجة تبرز تباين العلبة السوداء والليبل الكريمي المنقوش.",
-          "sheetRef": "LOURVIN — Brand Visuals"
-        },
-        {
-          "id": "lourvin-unboxing-carousel",
-          "type": "carousel",
-          "tagAr": "كاروسيل • 3 لقطات",
-          "tagEn": "Unboxing Carousel • 3 Slides",
-          "titleAr": "تفاصيل التغليف وتجربة الإهداء الفاخرة",
-          "titleEn": "Luxury Packaging, Bottle Closeup & Thank-You Card",
-          "hookAr": "تجربة إهداء متكاملة — من بطاقة الشكر لحد آخر تفصيلة في التغليف",
-          "hookEn": "3-slide brand storytelling carousel showcasing tactile packaging, close-up embossing, and luxury stationery.",
-          "slides": [
-            "https://lh3.googleusercontent.com/d/1XQYz8jM6jbVT0U30PXWWZHnBEH4-fZy_=s0",
-            "https://lh3.googleusercontent.com/d/1PcC0szmqkBzCIgcRCF4EaW8CT3PTiXDN=s0",
-            "https://lh3.googleusercontent.com/d/11AzzQHjXYCQjk5w_KZKuap1F_q__HtwX=s0"
-          ],
-          "caption": "لأن الهدية تكتمل بطريقة تقديمها..\nفي LOURVIN كل طلب بيوصلك بتغليف فاخر وبطاقة إهداء خاصة تعبّر عن ذوقك الرفيع من أول نظرة.",
-          "artDirection": "تسلسل بصري من 3 شرائح يبدأ بـ Macro Closeup للزجاجة، ثم تجربة التغليف الكاملة، وينتهي ببطاقة الشكر المذهّبة لرفع القيمة المدركة (Perceived Value).",
-          "sheetRef": "LOURVIN — Brand Identity"
-        },
-        {
-          "id": "lourvin-cover-identity",
-          "type": "graphic",
-          "tagAr": "هوية السوشيال",
-          "tagEn": "Social Identity",
-          "titleAr": "غلاف السوشيال ميديا والهوية الرسمية",
-          "titleEn": "Official Social Banner & Brand Presence",
-          "hookAr": "انطباع أول فخم يعكس هوية البراند من أول ثانية يدخل فيها العميل للصفحة",
-          "hookEn": "Velvet-draped widescreen brand banner anchoring LOURVIN's social media storefront.",
-          "image": "https://lh3.googleusercontent.com/d/1-S8nUrer0D45FyOaAOKwPaPTYmfnZav-=s0",
-          "caption": "أهلاً بكم في عالم LOURVIN — حيث تلتقي الفخامة الكلاسيكية بروح العطور النيش المعاصرة.",
-          "artDirection": "كادر بانورامي عريض بخلفية ستارة مخملية برغندي ورخام أسود يضع الزجاجة والعلبة في مركز التوازن البصري مع فراغ نظيف.",
-          "sheetRef": "LOURVIN — Social Kit"
-        }
-      ],
-      "badgeEn": "Luxury Perfume + 2 Videos"
     },
     {
       "id": "al-thunayan",
