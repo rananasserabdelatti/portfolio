@@ -2138,21 +2138,20 @@ a {
   box-shadow: var(--shadow-deep);
 }
 
-.postcard-shell.postcard-shell-centered {
-  grid-template-columns: 1fr;
-  max-width: 820px;
+.postcard-shell.postcard-shell-landing {
+  grid-template-columns: 170px 1fr;
+  max-width: 920px;
   margin-inline: auto;
-  text-align: center;
-  padding-top: 132px;
+  gap: 28px;
+  align-items: center;
 }
 
-.postcard-shell.postcard-shell-centered .postcard-desc {
-  margin-inline: auto;
-}
-
-.postcard-shell.postcard-shell-centered .contact-buttons {
-  max-width: 580px;
-  margin-inline: auto;
+.postcard-fairy-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 170px;
+  position: relative;
 }
 
 .postcard-visual {
@@ -2759,6 +2758,14 @@ a {
   .client-stage,
   .postcard-shell,
   .glass-story-card { padding: 20px; }
+  .postcard-shell.postcard-shell-landing {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    text-align: center;
+  }
+  .postcard-fairy-slot {
+    min-height: 120px;
+  }
   .fairy-guide {
     right: 10px;
     bottom: 34px;
@@ -2822,18 +2829,19 @@ a {
   opacity: 0;
 }
 
-/* Settled right ABOVE the Contact text — body rests peacefully while WINGS keep flapping! */
+/* Settled INSIDE the left side of the Contact Card — locked in place (never moves on scroll), ONLY wings flap! */
 .fairy-guide.is-settled {
+  position: relative;
+  left: auto;
+  right: auto;
+  top: auto;
+  bottom: auto;
+  width: 142px;
+  height: 148px;
   pointer-events: auto;
   opacity: 1;
-  right: auto;
-  bottom: auto;
-  left: 50%;
-  top: clamp(92px, 18vh, 146px);
-  width: 102px;
-  height: 106px;
-  transform: translateX(-50%) scale(1);
-  transition: left 0.85s cubic-bezier(0.22, 1, 0.36, 1), top 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+  transform: none;
+  transition: opacity 0.4s ease;
 }
 
 .fairy-guide.is-settled .fairy-sprite-box {

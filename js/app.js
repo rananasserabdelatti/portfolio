@@ -1,4 +1,4 @@
-import { PORTFOLIO_DATA } from './portfolio-data.js?v=29';
+import { PORTFOLIO_DATA } from './portfolio-data.js?v=30';
 
 const state = {
   charmGroup: 'all',
@@ -175,6 +175,7 @@ function initHeroInteractions() {
 function initFairyGuide() {
   const fairy = document.getElementById('fairyGuide');
   const badge = document.getElementById('fairyBadge');
+  const contactSlot = document.getElementById('contactFairySlot');
   if (!fairy) return;
 
   const mainSections = [
@@ -229,11 +230,17 @@ function initFairyGuide() {
     if (secId === 'contact') {
       clearInterval(trailInterval);
       fairy.classList.remove('is-hero-orbit', 'is-perched');
+      if (contactSlot && fairy.parentElement !== contactSlot) {
+        contactSlot.appendChild(fairy);
+      }
       fairy.classList.add('is-settled');
       if (badge) badge.textContent = 'Top ↑';
       return;
     }
 
+    if (fairy.parentElement !== document.body) {
+      document.body.appendChild(fairy);
+    }
     fairy.classList.remove('is-settled');
     if (hasPlayedEntrance) {
       fairy.classList.add('is-perched');
