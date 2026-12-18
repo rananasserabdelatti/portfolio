@@ -123,16 +123,18 @@ export const PORTFOLIO_DATA = {
       "color": "#8E6BBF",
       "accent": "#ECE3FA",
       "group": "tools",
-      "nameAr": "أدوات الذكاء الاصطناعي (AI Tools)",
-      "nameEn": "AI Tools Mastery",
+      "nameAr": "أدوات الـ AI في كل المجالات (محتوى • برمجة • UI/UX • مونتاج)",
+      "nameEn": "AI Powerhouse (Copy, Code, UI/UX & Video)",
       "levelAr": "مهارة أساسية",
-      "levelEn": "Core Mastery",
-      "descAr": "استخدام احترافي لأدوات الذكاء الاصطناعي في العصف الذهني، البحث، صياغة أفكار فيديوهات AI، وبناء Concepts بصرية سريعة ترفع جودة وسرعة الإنتاج.",
-      "descEn": "Leveraging modern AI tools for rapid ideation, research, AI video concepts, and visual prototyping.",
+      "levelEn": "Full-Stack AI",
+      "descAr": "توظيف أدوات الذكاء الاصطناعي في كل تفاصيل الشغل والحياة — من صياغة الأفكار والسكريبتات وتوليد ومونتاج فيديوهات الـ AI، لحد البرمجة وبناء المواقع التفاعلية وتصميم تجارب الـ UI/UX بسرعة واحترافية.",
+      "descEn": "Leveraging AI tools across literally every creative and freelance workflow — from copy ideation, prompt engineering, and AI video generation/montage to rapid coding, interactive web builds, and UI/UX prototyping.",
       "tools": [
-        "AI Prompting",
-        "AI Video Concepts",
-        "Research & Ideation"
+        "AI Copy & Prompts",
+        "AI Coding & Web",
+        "AI UI/UX Flows",
+        "AI Video & Montage",
+        "Freelance Ready"
       ]
     },
     {
@@ -233,52 +235,52 @@ export const PORTFOLIO_DATA = {
   ],
   "sneakPeek": [
     {
+      "clientId": "global-scan",
+      "itemId": "gs-gallbladder-vid",
+      "badge": "🔥 Viral Story Reel",
+      "labelAr": "جلوبال سكان — قصة أبو يوسف (رمضان)",
+      "labelEn": "Global Scan — Abu Youssef Viral Reel",
+      "thumb": "https://lh3.googleusercontent.com/d/1FVj8lIR7pOO6SFW2lIiCxZ0KL0zQI83v=w1200"
+    },
+    {
       "clientId": "safes-shop",
       "itemId": "safes-ai-tank",
-      "labelAr": "فيديو AI — الدبابة",
-      "labelEn": "AI Video — The Tank",
-      "thumb": "https://lh3.googleusercontent.com/d/1nRh5ubsrikwVX7tNxCyZsV5upBwyt7YJ=s0",
-      "badge": "🎬 AI Video"
+      "badge": "🎬 AI Video Ad",
+      "labelAr": "سيفز شوب — إعلان الدبابة بالـ AI",
+      "labelEn": "Safes Shop — AI Tank Ad",
+      "thumb": "https://lh3.googleusercontent.com/d/19NHe86TIaBqdQY2OId3sshqhztw3bGzw=w1200"
     },
     {
       "clientId": "sohail",
       "itemId": "sohail-quarter-cup",
-      "labelAr": "سُهيل — ربع الفنجان",
+      "badge": "☕ Storytelling",
+      "labelAr": "سهيل — ربع الفنجان",
       "labelEn": "Sohail — Quarter Cup",
-      "thumb": "https://lh3.googleusercontent.com/d/171uHjYranlykgy6ZLH4vY9S_hQoaLkwM=s0",
-      "badge": "☕ Storytelling"
-    },
-    {
-      "clientId": "dr-mohamed-hossam",
-      "itemId": "hossam-5cities-campaign",
-      "labelAr": "حملة الـ 5 محافظات",
-      "labelEn": "5-City Ad Campaign",
-      "thumb": "https://lh3.googleusercontent.com/d/1ZKZlqbe1tqGpGrIBgPNp32PosZjzj-Uw=s0",
-      "badge": "📣 Campaign"
-    },
-    {
-      "clientId": "dr-amr-abdelbary",
-      "itemId": "amr-vid-laser",
-      "labelAr": "ريلز الليزر — أوعية دموية",
-      "labelEn": "Vascular Laser Reel",
-      "thumb": "https://lh3.googleusercontent.com/d/1FTwM0fORZ7KqQZma5Q9WILE07ttDMUHv=s0",
-      "badge": "🩺 Medical Reel"
+      "thumb": "https://lh3.googleusercontent.com/d/171uHjYranlykgy6ZLH4vY9S_hQoaLkwM=s0"
     },
     {
       "clientId": "dr-ahmed-zayan",
       "itemId": "zayan-first-dinner",
-      "labelAr": "أول عزومة بعد العملية",
-      "labelEn": "First Dinner Post-Op",
-      "thumb": "https://lh3.googleusercontent.com/d/1blR0ebRHOKc6DMJWD78k9Z6Svw7zGk4w=s0",
-      "badge": "✨ Storytelling"
+      "badge": "✨ High-Reach Story",
+      "labelAr": "د. أحمد زيان — أول عزومة بعد العملية",
+      "labelEn": "Dr. Zayan — First Dinner Post-Op",
+      "thumb": "https://lh3.googleusercontent.com/d/1blR0ebRHOKc6DMJWD78k9Z6Svw7zGk4w=s0"
     },
     {
       "clientId": "plank-wood",
       "itemId": "pw-kitchens-carousel",
-      "badge": "🪵 Woodwork",
+      "badge": "🪵 Product Carousel",
       "labelAr": "بلانك وود — مطابخ مودرن",
       "labelEn": "Plank Wood — Modern Kitchens",
       "thumb": "https://lh3.googleusercontent.com/d/1-qMnRAfCvG8OPQLbIko_PfxqmOSrBBMj=s0"
+    },
+    {
+      "clientId": "dr-amr-abdelhady",
+      "itemId": "had-storm-reel",
+      "badge": "⚡ Viral Trendjacking",
+      "labelAr": "د. عمرو عبدالهادي — عاصفة التراب والمذاكرة",
+      "labelEn": "Dr. Abdelhady — Dust Storm Reel",
+      "thumb": "https://lh3.googleusercontent.com/d/14tlyhQJcD4XYG2wv3m2mqJyuwblrY9rD=w1200"
     }
   ],
   "clients": [

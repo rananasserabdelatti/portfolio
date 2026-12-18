@@ -1,4 +1,4 @@
-import { PORTFOLIO_DATA } from './portfolio-data.js?v=27';
+import { PORTFOLIO_DATA } from './portfolio-data.js?v=28';
 
 const state = {
   charmGroup: 'all',
@@ -188,6 +188,14 @@ function initFairyGuide() {
 
   let currentSection = 'hero';
   let hasPlayedEntrance = false;
+  let trailInterval = null;
+
+  function emitPixieSparkle() {
+    const r = fairy.getBoundingClientRect();
+    if (r.width > 0) {
+      spawnSparkles(r.left + r.width / 2, r.top + r.height / 2, 4);
+    }
+  }
 
   function playOnceAndPark() {
     if (hasPlayedEntrance) {
@@ -195,28 +203,38 @@ function initFairyGuide() {
       return;
     }
     hasPlayedEntrance = true;
-    fairy.classList.remove('is-perched', 'is-hero-orbit');
+    fairy.classList.remove('is-perched', 'is-settled', 'is-hero-orbit');
     void fairy.offsetWidth;
     fairy.classList.add('is-hero-orbit');
 
-    setTimeout(() => {
-      const r = fairy.getBoundingClientRect();
-      if (r.width > 0) {
-        spawnSparkles(r.left + r.width / 2, r.top + r.height / 2, 14);
-      }
-    }, 650);
+    // Emit glowing Tinker-Bell pixie dust trail along the curved flight!
+    clearInterval(trailInterval);
+    trailInterval = setInterval(emitPixieSparkle, 220);
 
     setTimeout(() => {
+      clearInterval(trailInterval);
       fairy.classList.remove('is-hero-orbit');
-      fairy.classList.add('is-perched');
-    }, 2620);
+      if (currentSection === 'contact') {
+        fairy.classList.add('is-settled');
+      } else {
+        fairy.classList.add('is-perched');
+      }
+    }, 3820);
   }
 
   function enterMainSection(secId) {
     if (secId === currentSection) return;
     currentSection = secId;
 
-    // Update badge cleanly while staying parked in the corner (never re-animates!)
+    if (secId === 'contact') {
+      clearInterval(trailInterval);
+      fairy.classList.remove('is-hero-orbit', 'is-perched');
+      fairy.classList.add('is-settled');
+      if (badge) badge.textContent = 'Top ↑';
+      return;
+    }
+
+    fairy.classList.remove('is-settled');
     if (hasPlayedEntrance) {
       fairy.classList.add('is-perched');
     }
@@ -228,7 +246,7 @@ function initFairyGuide() {
     const idx = mainSections.findIndex((s) => s.id === secId);
     const nextSec = mainSections[(idx + 1) % mainSections.length];
     if (badge) {
-      badge.textContent = idx === mainSections.length - 1 ? 'Top ↑' : `${nextSec.label}`;
+      badge.textContent = `${nextSec.label}`;
     }
   }
 
