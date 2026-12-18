@@ -2130,19 +2130,19 @@ a {
   backdrop-filter: blur(18px);
   border: 1.5px solid var(--border-rosy);
   border-radius: 34px;
-  padding: 44px 40px;
+  padding: 40px 38px;
   display: grid;
-  grid-template-columns: 320px 1fr;
-  gap: 40px;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 32px;
   align-items: center;
   box-shadow: var(--shadow-deep);
 }
 
 .postcard-shell.postcard-shell-landing {
-  grid-template-columns: 170px 1fr;
-  max-width: 920px;
+  grid-template-columns: 180px minmax(0, 1fr);
+  max-width: 940px;
   margin-inline: auto;
-  gap: 28px;
+  gap: 32px;
   align-items: center;
 }
 
@@ -2226,9 +2226,19 @@ a {
   flex-shrink: 0;
 }
 
+.cbtn-text {
+  min-width: 0;
+}
+
 .cbtn-text strong {
   display: block;
   font-size: 0.94rem;
+}
+
+.cbtn-text small {
+  display: block;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
 }
 
 .cbtn-text small {
